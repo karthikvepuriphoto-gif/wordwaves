@@ -69,7 +69,7 @@ export default {
     sky_blue: ['ఆకాశం నీలంగా ఉంది.', 'aakaasham neelangaa undi.'],
     like_green: ['నాకు ఆకుపచ్చ రంగు ఇష్టం.', 'naaku aakupachcha rangu ishtam.'],
     apple_red: ['ఆపిల్ ఎర్రగా ఉంది.', 'aapil erragaa undi.'],
-    like_dolphins: ['నాకు డాల్ఫిన్లు అంటే ఇష్టం.', 'naaku daalphinlu ante ishtam.'],
+    like_dolphins: ['నాకు డాల్ఫిన్\u200cలు అంటే ఇష్టం.', 'naaku daalphinlu ante ishtam.'],
     cat_milk: ['పిల్లి పాలు తాగుతుంది.', 'pilli paalu taagutundi.'],
     dog_runs: ['కుక్క పరిగెడుతుంది.', 'kukka parigedutundi.'],
     eat_rice: ['నేను అన్నం తింటాను.', 'nenu annam tintaanu.'],

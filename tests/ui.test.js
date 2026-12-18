@@ -16,7 +16,15 @@ async function boot({ width, height, touch }) {
   w.HTMLElement.prototype.scrollIntoView = function () {};
   w.HTMLElement.prototype.scrollTo = function () {};
   const played = [];
-  w.Audio = class { constructor(u) { this.src = u; played.push(u); } play() { return Promise.resolve(); } pause() {} };
+  w.Audio = class {
+    constructor(u) { this._src = ''; if (u) { this._src = u; played.push(u); } }
+    set src(v) { this._src = v || ''; if (v) played.push(v); }
+    get src() { return this._src; }
+    play() { return Promise.resolve(); }
+    pause() {}
+    load() {}
+    setAttribute() {}
+  };
   for (const k of ['window', 'document', 'localStorage', 'navigator', 'HTMLElement', 'Node', 'Blob', 'URL', 'Audio']) {
     Object.defineProperty(globalThis, k, { value: k === 'window' ? w : w[k], configurable: true, writable: true });
   }
@@ -98,7 +106,7 @@ for (const [name, size] of [['iPad', { width: 820, height: 1180, touch: true }],
     assert.ok(Object.keys(S.courses.te.words).length >= 3, JSON.stringify(S.courses));
     const saved = JSON.parse(d.defaultView.localStorage.getItem('wordwaves.v1'));
     assert.equal(saved.xp, S.xp);
-    assert.ok(env.played.some(u => u.includes('audio/te/')), 'Telugu robot voice clips were played');
+    assert.ok(env.played.some(u => typeof u === 'string' && u.includes('audio/te/') && u.endsWith('.mp3')), 'Telugu voice clips were played');
     // a wrong answer costs a heart and comes back later in the lesson
     click(d, d.querySelector('.node.current')); click(d, '[data-act="startNode"]');
     const L = main._test.UI.lesson;
@@ -143,7 +151,9 @@ for (const [name, size] of [['iPad', { width: 820, height: 1180, touch: true }],
     click(d, '[data-act="tab"][data-arg="me"]'); click(d, '[data-act="parentGate"]');
     const { a, b } = main._test.UI.sheet; d.getElementById('gateIn').value = String(a * b);
     click(d, '[data-act="gateCheck"]'); assert.equal(main._test.UI.screen, 'parent');
-    assert.ok(d.body.textContent.includes('Built-in robot voice'), 'Telugu shows its robot voice when the device has none');
+    assert.ok(d.body.textContent.includes('Built-in Telugu voice'), 'Telugu shows its built-in voice when the device has none');
+    assert.ok(d.body.textContent.includes('Your own recordings are always used first'));
+    assert.ok(d.querySelector('[data-act="recordLang"]'), 'grown-ups can still record a voice');
     const hearts = d.querySelector('[data-set="hearts"]'); hearts.checked = false;
     hearts.dispatchEvent(new d.defaultView.Event('change', { bubbles: true }));
     assert.equal(main._test.S.settings.hearts, false);

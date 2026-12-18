@@ -38,7 +38,7 @@ Every language has the same 12 units: Say hello, My family, Numbers 1 to 10, Col
 
 1. **Your own recordings** come first. A grown-up can record any word in the Grown-ups area. Recordings stay on that device.
 2. **The device's own voice** (the browser's speech voices). iPads and iPhones have voices for Spanish, French, Hindi, German, Italian, Portuguese, Japanese, Chinese and Korean.
-3. **Telugu robot voice.** iPads and iPhones don't have a Telugu speech voice. So WordWaves includes a sound clip for every Telugu word, phrase and letter (207 clips), made with the open-source speech program eSpeak NG. They sound robotic and are not perfect. For the best Telugu sound, record your own voice in the Grown-ups area. If a device does have a Telugu voice, a grown-up can choose it or the robot voice.
+3. **Telugu voice clips.** iPads and iPhones don't have a Telugu speech voice. WordWaves includes a sound clip for every Telugu word, phrase and letter (207 clips). They were made ahead of time with the neural voice Shruti (`te-IN-ShrutiNeural`) and are ordinary MP3 files, so they play on iPad Safari with no internet call and no API key. A grown-up's recording in the Grown-ups area is used instead of the clip for that word. If a device does have a Telugu voice, a grown-up can choose that or the built-in clips.
 
 Speaking exercises use the browser's speech recognition where it exists. If it isn't there, or doesn't know the language, the child says it out loud and taps **I said it!**
 
@@ -76,4 +76,4 @@ Add them to a unit in `data/curriculum.js`, then add the translation to every fi
 
 ## Credits
 
-Code, art and Tiki: original for WordWaves. Telugu clips: made with [eSpeak NG](https://github.com/espeak-ng/espeak-ng) (GPL-3.0).
+Code, art and Tiki: original for WordWaves. Telugu clips: pre-generated with the Microsoft Edge neural voice te-IN-ShrutiNeural through [edge-tts](https://github.com/rany2/edge-tts). The app does not contact that service while it is running.

@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import { LANGS, LANG_BY_CODE } from '../data/languages.js';
 import { ALL_WORDS, ALL_SENTENCES } from '../data/curriculum.js';
 import * as E from '../js/engine.js';
-import { existsSync, readFileSync } from 'fs';
-import { letterKey } from '../js/audio.js';
+import { existsSync, readFileSync, statSync } from 'fs';
+import { clipUrl, letterKey } from '../js/audio.js';
 
 const fresh = () => E.newState(Date.UTC(2026, 11, 1, 12));
 
@@ -26,14 +26,28 @@ test('phrases with English letters line up word for word', () => {
   }
 });
 
-test('Telugu has native script, English letters and a robot voice clip for every word, phrase and letter', () => {
+test('Telugu has native script, English letters and a playable voice clip for every word, phrase and letter', () => {
   const C = E.buildCourse(LANG_BY_CODE.te);
+  const keys = [];
   for (const it of Object.values(C.items)) {
     assert.match(it.text, /[\u0C00-\u0C7F]/, `${it.id} not in Telugu script`);
     assert.ok(it.tr, `${it.id} has no English letters`);
-    assert.ok(existsSync(new URL(`../audio/te/${it.id}.mp3`, import.meta.url)), `no clip for ${it.id}`);
+    keys.push(it.id);
   }
-  for (const l of C.letters.groups.flatMap(g => g.letters)) assert.ok(existsSync(new URL(`../audio/te/${letterKey(l[0])}.mp3`, import.meta.url)), `no clip for letter ${l[0]}`);
+  for (const l of C.letters.groups.flatMap(g => g.letters)) keys.push(letterKey(l[0]));
+  for (const key of keys) {
+    const file = new URL(`../audio/te/${key}.mp3`, import.meta.url);
+    assert.ok(existsSync(file), `no clip for ${key}`);
+    const buf = readFileSync(file);
+    assert.ok(buf.length > 1500, `${key} clip is empty or too small (${buf.length})`);
+    const id3 = buf[0] === 0x49 && buf[1] === 0x44 && buf[2] === 0x33;
+    const frame = buf[0] === 0xff && (buf[1] & 0xe0) === 0xe0;
+    assert.ok(id3 || frame, `${key} is not an MP3`);
+    const url = new URL(clipUrl('te', key));
+    assert.ok(url.pathname.endsWith(`/audio/te/${key}.mp3`), url.pathname);
+    assert.notEqual(url.pathname, `/audio/te/${key}.mp3`, 'clip path must keep the /wordwaves/ subpath');
+  }
+  assert.equal(statSync(new URL('../audio/te', import.meta.url)).isDirectory(), true);
 });
 
 test('every lesson in every language can be answered correctly', () => {

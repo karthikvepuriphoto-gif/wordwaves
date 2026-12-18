@@ -70,22 +70,45 @@ export async function getRecording(code, key) {
     recCache.set(k, url); return url;
   } catch { recCache.set(k, null); return null; }
 }
+function rememberRecordings(code, keys) {
+  recordedCodes[code] = keys.length;
+  recordedKeys.set(code, new Set(keys));
+}
 export async function saveRecording(code, key, blob) {
   const d = await db();
   await new Promise((res, rej) => { const t = d.transaction('rec', 'readwrite'); t.objectStore('rec').put(blob, `${code}:${key}`); t.oncomplete = res; t.onerror = () => rej(t.error); });
-  const old = recCache.get(`${code}:${key}`); if (old) URL.revokeObjectURL(old);
-  recCache.delete(`${code}:${key}`);
-  recordedCodes[code] = (await listRecordings(code)).length;
+  const cacheKey = `${code}:${key}`;
+  const old = recCache.get(cacheKey); if (old) URL.revokeObjectURL(old);
+  // Keep the new clip in memory so the next tap can play it immediately.
+  recCache.set(cacheKey, URL.createObjectURL(blob));
+  const set = new Set(recordedKeys.get(code) || []);
+  set.add(key);
+  recordedKeys.set(code, set);
+  recordedCodes[code] = set.size;
 }
 export async function deleteRecording(code, key) {
   const d = await db();
   await new Promise((res, rej) => { const t = d.transaction('rec', 'readwrite'); t.objectStore('rec').delete(`${code}:${key}`); t.oncomplete = res; t.onerror = () => rej(t.error); });
-  recCache.delete(`${code}:${key}`);
-  recordedCodes[code] = (await listRecordings(code)).length;
+  const cacheKey = `${code}:${key}`;
+  const old = recCache.get(cacheKey); if (old) URL.revokeObjectURL(old);
+  recCache.set(cacheKey, null);
+  const set = new Set(recordedKeys.get(code) || []);
+  set.delete(key);
+  recordedKeys.set(code, set);
+  recordedCodes[code] = set.size;
 }
 let recordedCodes = {};
+const recordedKeys = new Map(); // code -> Set of keys a grown-up recorded on this device
 export async function refreshRecordedCounts(codes) {
-  for (const c of codes) recordedCodes[c] = (await listRecordings(c)).length;
+  for (const c of codes) {
+    try {
+      const keys = await listRecordings(c);
+      rememberRecordings(c, keys);
+      await Promise.all(keys.map(k => getRecording(c, k)));
+    } catch {
+      rememberRecordings(c, []);
+    }
+  }
   return recordedCodes;
 }
 
@@ -112,21 +135,88 @@ export function stopRecording() {
 }
 
 // ---------- playing ----------
+// One audio element, reused. iPad Safari only allows sound that starts in a tap,
+// and it will play later clips on that same element. A brand-new Audio() for
+// every word is what makes the second tap go silent.
 let currentAudio = null;
+let playGen = 0;
+let cancelPlay = null;
+const SILENT_MP3 = 'data:audio/mpeg;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjYwLjE2LjEwMAAAAAAAAAAAAAAA//tQwAAAAAAAAAAAAAAAAAAAAAAASW5mbwAAAA8AAAADAAADQgB/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f3+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7////////////////////////////////////////////8AAAAATGF2YzYwLjMxAAAAAAAAAAAAAAAAJAKjAAAAAAAAA0JZGH7JAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/7UMQAA8AAAaQAAAAgAAA0gAAABExBTUUzLjEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy4xMDBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVX/+1LEXYPAAAGkAAAAIAAANIAAAARVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/7UsShg8AAAaQAAAAgAAA0gAAABFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV';
+
+function media() {
+  // Rebuild if the page's Audio constructor changed (tests boot a fresh window).
+  if (currentAudio && (typeof Audio === 'undefined' || currentAudio instanceof Audio)) return currentAudio;
+  currentAudio = null;
+  const a = new Audio();
+  a.preload = 'auto';
+  a.playsInline = true;
+  try { a.setAttribute('playsinline', ''); a.setAttribute('webkit-playsinline', ''); } catch {}
+  try {
+    if (typeof document !== 'undefined' && document.body) {
+      a.setAttribute('aria-hidden', 'true');
+      a.style.display = 'none';
+      document.body.appendChild(a);
+    }
+  } catch {}
+  currentAudio = a;
+  return a;
+}
+
+// Clip URL follows the script file, so it stays under /wordwaves/ on GitHub Pages
+// whether or not the page address has a trailing slash.
+export function clipUrl(code, key) {
+  return new URL(`../audio/${code}/${key}.mp3`, import.meta.url).href;
+}
+
+function primeMedia() {
+  if (typeof Audio === 'undefined') return;
+  const a = media();
+  if (a._wwPrimed) return;
+  a._wwPrimed = true;
+  const gen = playGen;
+  try { a.src = SILENT_MP3; } catch {}
+  let p;
+  try { p = a.play(); } catch { return; }
+  const finish = () => { if (gen !== playGen) return; try { a.pause(); } catch {} };
+  if (p && p.then) p.then(finish, finish);
+}
+
 function playUrl(url, slow) {
   return new Promise(res => {
-    stopAll();
-    const a = new Audio(url);
-    currentAudio = a;
-    a.preservesPitch = true; a.webkitPreservesPitch = true;
-    a.playbackRate = slow ? 0.7 : 1;
-    a.onended = () => res(true); a.onerror = () => res(false);
-    a.play().catch(() => res(false));
+    try { synth?.cancel(); } catch {}
+    if (cancelPlay) cancelPlay();
+    playGen++;
+    const a = media();
+    const rate = slow ? 0.7 : 1;
+    let settled = false;
+    const done = ok => {
+      if (settled) return;
+      settled = true;
+      if (cancelPlay === finish) cancelPlay = null;
+      res(ok);
+    };
+    const finish = () => done(false);
+    cancelPlay = finish;
+    a.onended = () => done(true);
+    a.onerror = () => done(false);
+    const apply = () => {
+      try { a.playbackRate = rate; a.preservesPitch = true; a.webkitPreservesPitch = true; } catch {}
+    };
+    a.onloadedmetadata = apply;
+    a.onplaying = apply;
+    try { a.pause(); } catch {}
+    if (a.src !== url) a.src = url;
+    else { try { a.currentTime = 0; } catch {} }
+    apply();
+    let p;
+    try { p = a.play(); } catch { done(false); return; }
+    if (p && p.catch) p.catch(() => done(false));
   });
 }
 export function stopAll() {
   try { synth?.cancel(); } catch {}
-  if (currentAudio) { try { currentAudio.pause(); } catch {} currentAudio = null; }
+  if (cancelPlay) cancelPlay();
+  if (currentAudio) { try { currentAudio.pause(); } catch {} }
 }
 function speakWith(voice, text, langTag, slow) {
   return new Promise(res => {
@@ -144,8 +234,8 @@ function speakWith(voice, text, langTag, slow) {
 }
 
 /**
- * How this language can speak on this device. 'recorded' | 'device' | 'robot' | 'none'
- * pref: user setting 'auto' | 'device' | 'robot'
+ * How this language can speak on this device. 'device' | 'robot' | 'none'
+ * pref: user setting 'auto' | 'robot'. 'robot' is the saved name for the built-in clips.
  */
 export function voiceSource(lang, pref = 'auto') {
   const dev = bestVoice(lang);
@@ -159,19 +249,26 @@ export function hasAudio(lang, pref) {
 }
 
 /** Play an item or letter. ref = { key, text } */
-// Plays a word. iPad and iPhone only allow sound that starts right after a tap,
-// so when we already know there is no recording we play without waiting.
+// A grown-up's recording wins. Otherwise play straight away, inside the tap.
+// Waiting on IndexedDB first is what makes iPad Safari drop the sound.
 export function say(lang, ref, { slow = false, pref = 'auto' } = {}) {
-  const k = `${lang.code}:${ref.key}`;
-  const cached = recCache.get(k);
-  if (cached) return playUrl(cached, slow);
-  if (cached === null || recordedCodes[lang.code] === 0) return playFallback(lang, ref, slow, pref);
-  return getRecording(lang.code, ref.key).then(rec => rec ? playUrl(rec, slow) : playFallback(lang, ref, slow, pref));
+  const cacheKey = `${lang.code}:${ref.key}`;
+  const keys = recordedKeys.get(lang.code);
+  if (keys && keys.has(ref.key)) {
+    const cached = recCache.get(cacheKey);
+    if (cached) return playUrl(cached, slow);
+    return getRecording(lang.code, ref.key).then(rec => rec ? playUrl(rec, slow) : playFallback(lang, ref, slow, pref));
+  }
+  const played = playFallback(lang, ref, slow, pref);
+  if (!keys) {
+    getRecording(lang.code, ref.key).then(rec => { if (rec) playUrl(rec, slow); }).catch(() => {});
+  }
+  return played;
 }
 function playFallback(lang, ref, slow, pref) {
   const src = voiceSource(lang, pref);
   if (src === 'device') return speakWith(bestVoice(lang), ref.text, lang.speechLang, slow);
-  if (src === 'robot') return playUrl(`audio/${lang.code}/${ref.key}.mp3`, slow);
+  if (src === 'robot') return playUrl(clipUrl(lang.code, ref.key), slow);
   return Promise.resolve(false);
 }
 // Speak English (for prompts) with the device's English voice.
@@ -208,7 +305,8 @@ export function listen(langTag, timeoutMs = 7000) {
 let ctx = null;
 let spoke = false;
 export function unlockSfx() {
-  // The first tap also wakes up the speech voice on iPad and iPhone.
+  // The first tap unlocks the shared clip player and the speech voice on iPad and iPhone.
+  primeMedia();
   if (!spoke && synth && typeof SpeechSynthesisUtterance !== 'undefined') {
     spoke = true;
     try { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; synth.speak(u); } catch {}

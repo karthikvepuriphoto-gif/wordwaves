@@ -1,5 +1,5 @@
 // Made by scripts/make-sw.mjs. Keeps WordWaves working offline.
-const CACHE = 'wordwaves-0e3df1472c';
+const CACHE = 'wordwaves-296c3864c4';
 const CORE = [
  "./",
  "css/app.css",
@@ -37,12 +37,14 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
+  // iPad Safari asks audio files for byte ranges. Answer those from the full clip,
+  // or the word never starts.
+  if (url.pathname.includes('/audio/')) { e.respondWith(serveAudio(e.request)); return; }
   e.respondWith(caches.open(CACHE).then(async c => {
     const hit = await c.match(e.request, { ignoreSearch: true });
     if (hit) return hit;
     try {
       const res = await fetch(e.request);
-      if (res.ok && url.pathname.includes('/audio/')) c.put(e.request, res.clone());
       return res;
     } catch (err) {
       if (e.request.mode === 'navigate') return c.match('./');
@@ -50,3 +52,35 @@ self.addEventListener('fetch', e => {
     }
   }));
 });
+async function serveAudio(request) {
+  const cache = await caches.open(CACHE);
+  const full = new Request(request.url, { method: 'GET' });
+  let res = await cache.match(full);
+  if (!res) {
+    const net = await fetch(full);
+    if (net.ok && net.status === 200) { await cache.put(full, net.clone()); res = net; }
+    else return net;
+  }
+  const range = request.headers.get('range');
+  if (!range) return res;
+  const bytes = await res.clone().arrayBuffer();
+  const m = /bytes=(\d+)-(\d*)/.exec(range);
+  if (!m) return res;
+  const start = Number(m[1]);
+  let end = m[2] ? Number(m[2]) : bytes.byteLength - 1;
+  if (!Number.isFinite(start) || start >= bytes.byteLength) {
+    return new Response(null, { status: 416, headers: { 'Content-Range': 'bytes */' + bytes.byteLength } });
+  }
+  end = Math.min(end, bytes.byteLength - 1);
+  const slice = bytes.slice(start, end + 1);
+  const type = res.headers.get('Content-Type') || 'audio/mpeg';
+  return new Response(slice, {
+    status: 206,
+    headers: {
+      'Content-Type': type,
+      'Content-Range': 'bytes ' + start + '-' + end + '/' + bytes.byteLength,
+      'Content-Length': String(slice.byteLength),
+      'Accept-Ranges': 'bytes',
+    },
+  });
+}
