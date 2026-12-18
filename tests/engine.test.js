@@ -9,7 +9,7 @@ import { clipUrl, letterKey } from '../js/audio.js';
 const fresh = () => E.newState(Date.UTC(2026, 11, 1, 12));
 
 test('every language translates every word and phrase', () => {
-  assert.equal(LANGS.length, 10);
+  assert.equal(LANGS.length, 13);
   for (const L of LANGS) {
     for (const w of Object.values(ALL_WORDS)) assert.ok(L.words[w.id], `${L.code} is missing word ${w.id}`);
     for (const s of Object.values(ALL_SENTENCES)) assert.ok(L.sentences[s.id], `${L.code} is missing phrase ${s.id}`);
@@ -123,7 +123,7 @@ test('practice and mistakes', () => {
 });
 
 test('letters lessons for Telugu, Hindi, Japanese and Korean', () => {
-  for (const code of ['te', 'hi', 'ja', 'ko']) {
+  for (const code of ['te', 'ta', 'ml', 'kn', 'hi', 'ja', 'ko']) {
     const C = E.buildCourse(LANG_BY_CODE[code]);
     assert.ok(C.letters, code);
     C.letters.groups.forEach((g, i) => {
@@ -189,4 +189,31 @@ test('offline file list names only files that exist', () => {
   const sw = readFileSync(new URL('../sw.js', import.meta.url), 'utf8');
   const list = JSON.parse(sw.match(/const CORE = (\[[\s\S]*?\]);/)[1]);
   for (const f of list) if (f !== './') assert.ok(existsSync(new URL('../' + f, import.meta.url)), f);
+});
+
+test('Tamil, Malayalam and Kannada are written in their own scripts with English letters', () => {
+  const scripts = { ta: /[\u0B80-\u0BFF]/, ml: /[\u0D00-\u0D7F]/, kn: /[\u0C80-\u0CFF]/ };
+  for (const [code, re] of Object.entries(scripts)) {
+    const C = E.buildCourse(LANG_BY_CODE[code]);
+    for (const it of Object.values(C.items)) {
+      assert.match(it.text, re, `${code}:${it.id} is not in its own script`);
+      assert.ok(it.tr && /^[\x20-\x7E\u0100-\u024F\u1E00-\u1EFF]+$/.test(it.tr), `${code}:${it.id} English letters "${it.tr}"`);
+    }
+    for (const l of C.letters.groups.flatMap(g => g.letters)) assert.match(l[0], re, `${code} letter ${l[0]}`);
+  }
+});
+
+test('voice clip list matches the files in audio/, and every clip file has a matching word', async () => {
+  const { CLIPS } = await import('../data/clips.js');
+  const { readdirSync } = await import('fs');
+  const dirs = readdirSync(new URL('../audio/', import.meta.url), { withFileTypes: true }).filter(d => d.isDirectory()).map(d => d.name);
+  for (const code of dirs) {
+    const files = readdirSync(new URL(`../audio/${code}/`, import.meta.url)).filter(f => f.endsWith('.mp3'));
+    assert.equal(CLIPS[code] || 0, files.length, `data/clips.js is out of date for ${code}: run node scripts/make-sw.mjs`);
+    const L = LANG_BY_CODE[code]; assert.ok(L, `audio/${code} is not a language`);
+    const C = E.buildCourse(L);
+    const keys = new Set([...Object.keys(C.items), ...(C.letters ? C.letters.groups.flatMap(g => g.letters).map(l => letterKey(l[0])) : [])]);
+    for (const f of files) assert.ok(keys.has(f.replace(/\.mp3$/, '')), `audio/${code}/${f} does not match any word, phrase or letter`);
+    assert.equal(L.bundledAudio, files.length > 0);
+  }
 });

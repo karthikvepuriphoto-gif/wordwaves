@@ -11,6 +11,9 @@ WordWaves is an original app. Its name, mascot, art and sounds are its own. It u
 | | Language | Written as |
 |---|---|---|
 | te | Telugu (తెలుగు) | Telugu script, with English letters underneath |
+| ta | Tamil (தமிழ்) | Tamil script, with English letters |
+| ml | Malayalam (മലയാളം) | Malayalam script, with English letters |
+| kn | Kannada (ಕನ್ನಡ) | Kannada script, with English letters |
 | es | Spanish | |
 | fr | French | |
 | hi | Hindi (हिन्दी) | Devanagari, with English letters |
@@ -21,7 +24,7 @@ WordWaves is an original app. Its name, mascot, art and sounds are its own. It u
 | zh | Chinese (中文) | simplified characters, with pinyin |
 | ko | Korean (한국어) | Hangul, with English letters |
 
-Every language has the same 12 units: Say hello, My family, Numbers 1 to 10, Colours, Animals, Food and drinks, My body, Home and school, Things I do, Nature and weather, Describing things, Days and time. That is 118 words and 38 phrases per language, in 59 lessons. Telugu, Hindi, Japanese and Korean also have **letter lessons** for their alphabets.
+Every language has the same 12 units: Say hello, My family, Numbers 1 to 10, Colours, Animals, Food and drinks, My body, Home and school, Things I do, Nature and weather, Describing things, Days and time. That is 118 words and 38 phrases per language, in 59 lessons. Telugu, Tamil, Malayalam, Kannada, Hindi, Japanese and Korean also have **letter lessons** for their alphabets.
 
 ## What's in it
 
@@ -39,6 +42,7 @@ Every language has the same 12 units: Say hello, My family, Numbers 1 to 10, Col
 1. **Your own recordings** come first. A grown-up can record any word in the Grown-ups area. Recordings stay on that device.
 2. **The device's own voice** (the browser's speech voices). iPads and iPhones have voices for Spanish, French, Hindi, German, Italian, Portuguese, Japanese, Chinese and Korean.
 3. **Telugu voice clips.** iPads and iPhones don't have a Telugu speech voice. WordWaves includes a sound clip for every Telugu word, phrase and letter (207 clips). They were made ahead of time with the neural voice Shruti (`te-IN-ShrutiNeural`) and are ordinary MP3 files, so they play on iPad Safari with no internet call and no API key. A grown-up's recording in the Grown-ups area is used instead of the clip for that word. If a device does have a Telugu voice, a grown-up can choose that or the built-in clips.
+4. **Tamil, Malayalam and Kannada clips** work the same way once their MP3 files are added. [AUDIO.md](AUDIO.md) lists every file and what it should say. Until then these languages play only a device voice if the device has one, or a grown-up's recordings, and leave out listening exercises.
 
 Speaking exercises use the browser's speech recognition where it exists. If it isn't there, or doesn't know the language, the child says it out loud and taps **I said it!**
 

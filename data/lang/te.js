@@ -1,7 +1,7 @@
 // Telugu. Transliteration uses simple spelling for kids: double vowels are long sounds (aa = ఆ, ee = ఈ, oo = ఊ).
 export default {
   code: 'te', name: 'Telugu', native: 'తెలుగు', badge: 'అ', color: '#e8590c', speechLang: 'te-IN',
-  script: true, joiner: ' ', bundledAudio: true,
+  script: true, joiner: ' ',
   about: 'Spoken by about 95 million people, mostly in Andhra Pradesh and Telangana.',
   words: {
     hello: ['నమస్కారం', 'namaskaaram'],

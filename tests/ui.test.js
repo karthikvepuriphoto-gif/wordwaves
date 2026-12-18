@@ -84,7 +84,7 @@ for (const [name, size] of [['iPad', { width: 820, height: 1180, touch: true }],
     d.getElementById('obName').value = 'Arjun';
     d.getElementById('obName').dispatchEvent(new d.defaultView.Event('input', { bubbles: true }));
     click(d, '[data-act="obName"]');
-    assert.equal(d.querySelectorAll('.lang-card').length, 10);
+    assert.equal(d.querySelectorAll('.lang-card').length, 13);
     click(d, '[data-act="obLang"][data-arg="te"]');
     click(d, '[data-act="obNext"]');
     click(d, '[data-act="obGoal"][data-arg="10"]');
@@ -127,7 +127,7 @@ for (const [name, size] of [['iPad', { width: 820, height: 1180, touch: true }],
     const env = await boot(size); const { d, main } = env;
     main._test.S.onboarded = true; main._test.S.current = 'es'; main._test.render();
     for (const t of ['practice', 'words', 'shop', 'me', 'learn']) { click(d, `[data-act="tab"][data-arg="${t}"]`); assert.ok(d.querySelector(`.tab-${t}`)); }
-    click(d, '[data-act="courses"]'); assert.equal(d.querySelectorAll('.lang-row').length, 10);
+    click(d, '[data-act="courses"]'); assert.equal(d.querySelectorAll('.lang-row').length, 13);
     click(d, '[data-act="switch"][data-arg="fr"]'); assert.equal(main._test.S.current, 'fr');
     // a typing exercise with accent buttons
     const E = await import('../js/engine.js'); const { LANG_BY_CODE } = await import('../data/languages.js');

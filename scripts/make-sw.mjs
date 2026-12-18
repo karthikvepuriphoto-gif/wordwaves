@@ -6,6 +6,13 @@ import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const walk = d => readdirSync(join(root, d)).flatMap(f => { const p = d ? `${d}/${f}` : f; return statSync(join(root, p)).isDirectory() ? walk(p) : [p]; });
+// Which languages have voice clips in audio/<code>/, so the app knows it can play them.
+const clips = {};
+for (const code of readdirSync(join(root, 'audio')).filter(d => statSync(join(root, 'audio', d)).isDirectory()).sort()) {
+  const n = readdirSync(join(root, 'audio', code)).filter(f => f.endsWith('.mp3')).length;
+  if (n) clips[code] = n;
+}
+writeFileSync(join(root, 'data/clips.js'), `// Made by scripts/make-sw.mjs: how many voice clips each language has in audio/<code>/.\nexport const CLIPS = ${JSON.stringify(clips)};\n`);
 const core = ['index.html', 'manifest.webmanifest', ...['css', 'js', 'data', 'icons'].flatMap(walk)].sort();
 const h = createHash('sha1');
 for (const f of [...core, ...walk('audio')]) h.update(f).update(readFileSync(join(root, f)));

@@ -1,0 +1,208 @@
+file	say	transliteration	english	kind
+audio/te/hello.mp3	నమస్కారం	namaskaaram	hello	word
+audio/te/goodbye.mp3	వెళ్ళొస్తాను	vellostaanu	goodbye	word
+audio/te/thanks.mp3	ధన్యవాదాలు	dhanyavaadaalu	thank you	word
+audio/te/please.mp3	దయచేసి	dayachesi	please	word
+audio/te/yes.mp3	అవును	avunu	yes	word
+audio/te/no.mp3	కాదు	kaadu	no	word
+audio/te/sorry.mp3	క్షమించండి	kshaminchandi	sorry	word
+audio/te/friend.mp3	స్నేహితుడు	snehitudu	friend	word
+audio/te/good_morning.mp3	శుభోదయం	shubhodayam	good morning	word
+audio/te/good_night.mp3	శుభరాత్రి	shubharaatri	good night	word
+audio/te/how_are_you.mp3	మీరు ఎలా ఉన్నారు?	meeru elaa unnaaru?	How are you?	phrase
+audio/te/i_am_fine.mp3	నేను బాగున్నాను.	nenu baagunnaanu.	I am fine.	phrase
+audio/te/whats_your_name.mp3	మీ పేరు ఏమిటి?	mee peru emiti?	What is your name?	phrase
+audio/te/my_name.mp3	నా పేరు లియో.	naa peru Leo.	My name is Leo.	phrase
+audio/te/mother.mp3	అమ్మ	amma	mother	word
+audio/te/father.mp3	నాన్న	naanna	father	word
+audio/te/brother.mp3	అన్నయ్య	annayya	brother	word
+audio/te/sister.mp3	అక్క	akka	sister	word
+audio/te/grandmother.mp3	నానమ్మ	naanamma	grandmother	word
+audio/te/grandfather.mp3	తాతయ్య	taatayya	grandfather	word
+audio/te/baby.mp3	పాపాయి	paapaayi	baby	word
+audio/te/family.mp3	కుటుంబం	kutumbam	family	word
+audio/te/this_is_mother.mp3	ఈమె మా అమ్మ.	eeme maa amma.	This is my mother.	phrase
+audio/te/love_family.mp3	నేను మా కుటుంబాన్ని ప్రేమిస్తాను.	nenu maa kutumbaanni premistaanu.	I love my family.	phrase
+audio/te/have_brother.mp3	నాకు ఒక అన్నయ్య ఉన్నాడు.	naaku oka annayya unnaadu.	I have a brother.	phrase
+audio/te/one.mp3	ఒకటి	okati	one	word
+audio/te/two.mp3	రెండు	rendu	two	word
+audio/te/three.mp3	మూడు	moodu	three	word
+audio/te/four.mp3	నాలుగు	naalugu	four	word
+audio/te/five.mp3	ఐదు	aidu	five	word
+audio/te/six.mp3	ఆరు	aaru	six	word
+audio/te/seven.mp3	ఏడు	edu	seven	word
+audio/te/eight.mp3	ఎనిమిది	enimidi	eight	word
+audio/te/nine.mp3	తొమ్మిది	tommidi	nine	word
+audio/te/ten.mp3	పది	padi	ten	word
+audio/te/age.mp3	నా వయసు తొమ్మిది సంవత్సరాలు.	naa vayasu tommidi samvatsaraalu.	I am nine years old.	phrase
+audio/te/three_friends.mp3	నాకు ముగ్గురు స్నేహితులు ఉన్నారు.	naaku mugguru snehitulu unnaaru.	I have three friends.	phrase
+audio/te/red.mp3	ఎరుపు	erupu	red	word
+audio/te/blue.mp3	నీలం	neelam	blue	word
+audio/te/green.mp3	ఆకుపచ్చ	aakupachcha	green	word
+audio/te/yellow.mp3	పసుపు	pasupu	yellow	word
+audio/te/black.mp3	నలుపు	nalupu	black	word
+audio/te/white.mp3	తెలుపు	telupu	white	word
+audio/te/orange.mp3	నారింజ	naarinja	orange	word
+audio/te/pink.mp3	గులాబీ	gulaabee	pink	word
+audio/te/purple.mp3	ఊదా	oodaa	purple	word
+audio/te/brown.mp3	గోధుమ రంగు	godhuma rangu	brown	word
+audio/te/sky_blue.mp3	ఆకాశం నీలంగా ఉంది.	aakaasham neelangaa undi.	The sky is blue.	phrase
+audio/te/like_green.mp3	నాకు ఆకుపచ్చ రంగు ఇష్టం.	naaku aakupachcha rangu ishtam.	I like green.	phrase
+audio/te/apple_red.mp3	ఆపిల్ ఎర్రగా ఉంది.	aapil erragaa undi.	The apple is red.	phrase
+audio/te/dog.mp3	కుక్క	kukka	dog	word
+audio/te/cat.mp3	పిల్లి	pilli	cat	word
+audio/te/dolphin.mp3	డాల్ఫిన్	daalphin	dolphin	word
+audio/te/fish.mp3	చేప	chepa	fish	word
+audio/te/bird.mp3	పక్షి	pakshi	bird	word
+audio/te/elephant.mp3	ఏనుగు	enugu	elephant	word
+audio/te/lion.mp3	సింహం	simham	lion	word
+audio/te/monkey.mp3	కోతి	koti	monkey	word
+audio/te/cow.mp3	ఆవు	aavu	cow	word
+audio/te/turtle.mp3	తాబేలు	taabelu	turtle	word
+audio/te/like_dolphins.mp3	నాకు డాల్ఫిన్‌లు అంటే ఇష్టం.	naaku daalphinlu ante ishtam.	I like dolphins.	phrase
+audio/te/cat_milk.mp3	పిల్లి పాలు తాగుతుంది.	pilli paalu taagutundi.	The cat drinks milk.	phrase
+audio/te/dog_runs.mp3	కుక్క పరిగెడుతుంది.	kukka parigedutundi.	The dog runs.	phrase
+audio/te/water.mp3	నీళ్ళు	neellu	water	word
+audio/te/milk.mp3	పాలు	paalu	milk	word
+audio/te/rice.mp3	అన్నం	annam	rice	word
+audio/te/bread.mp3	రొట్టె	rotte	bread	word
+audio/te/apple.mp3	ఆపిల్	aapil	apple	word
+audio/te/banana.mp3	అరటిపండు	aratipandu	banana	word
+audio/te/mango.mp3	మామిడిపండు	maamidipandu	mango	word
+audio/te/egg.mp3	గుడ్డు	guddu	egg	word
+audio/te/juice.mp3	పండ్ల రసం	pandla rasam	juice	word
+audio/te/ice_cream.mp3	ఐస్ క్రీమ్	ais kreem	ice cream	word
+audio/te/eat_rice.mp3	నేను అన్నం తింటాను.	nenu annam tintaanu.	I eat rice.	phrase
+audio/te/drink_water.mp3	నేను నీళ్ళు తాగుతాను.	nenu neellu taagutaanu.	I drink water.	phrase
+audio/te/hungry.mp3	నాకు ఆకలిగా ఉంది.	naaku aakaligaa undi.	I am hungry.	phrase
+audio/te/want_icecream.mp3	నాకు ఐస్ క్రీమ్ కావాలి.	naaku ais kreem kaavaali.	I want ice cream.	phrase
+audio/te/head.mp3	తల	tala	head	word
+audio/te/eye.mp3	కన్ను	kannu	eye	word
+audio/te/ear.mp3	చెవి	chevi	ear	word
+audio/te/nose.mp3	ముక్కు	mukku	nose	word
+audio/te/mouth.mp3	నోరు	noru	mouth	word
+audio/te/hand.mp3	చేయి	cheyi	hand	word
+audio/te/foot.mp3	కాలు	kaalu	foot	word
+audio/te/hair.mp3	జుట్టు	juttu	hair	word
+audio/te/tooth.mp3	పన్ను	pannu	tooth	word
+audio/te/face.mp3	ముఖం	mukham	face	word
+audio/te/two_eyes.mp3	నాకు రెండు కళ్ళు ఉన్నాయి.	naaku rendu kallu unnaayi.	I have two eyes.	phrase
+audio/te/wash_hands.mp3	చేతులు కడుక్కో.	chetulu kadukko.	Wash your hands.	phrase
+audio/te/hair_black.mp3	నా జుట్టు నల్లగా ఉంది.	naa juttu nallagaa undi.	My hair is black.	phrase
+audio/te/house.mp3	ఇల్లు	illu	house	word
+audio/te/school.mp3	బడి	badi	school	word
+audio/te/book.mp3	పుస్తకం	pustakam	book	word
+audio/te/pen.mp3	పెన్ను	pennu	pen	word
+audio/te/teacher.mp3	ఉపాధ్యాయుడు	upaadhyaayudu	teacher	word
+audio/te/chair.mp3	కుర్చీ	kurchee	chair	word
+audio/te/door.mp3	తలుపు	talupu	door	word
+audio/te/ball.mp3	బంతి	banti	ball	word
+audio/te/bag.mp3	సంచి	sanchi	bag	word
+audio/te/computer.mp3	కంప్యూటర్	kampyootar	computer	word
+audio/te/go_school.mp3	నేను బడికి వెళ్తాను.	nenu badiki veltaanu.	I go to school.	phrase
+audio/te/my_book.mp3	ఇది నా పుస్తకం.	idi naa pustakam.	This is my book.	phrase
+audio/te/where_bag.mp3	నా సంచి ఎక్కడ ఉంది?	naa sanchi ekkada undi?	Where is my bag?	phrase
+audio/te/eat.mp3	తినడం	tinadam	to eat	word
+audio/te/drink.mp3	తాగడం	taagadam	to drink	word
+audio/te/go.mp3	వెళ్ళడం	velladam	to go	word
+audio/te/come.mp3	రావడం	raavadam	to come	word
+audio/te/play.mp3	ఆడడం	aadadam	to play	word
+audio/te/read.mp3	చదవడం	chadavadam	to read	word
+audio/te/write.mp3	రాయడం	raayadam	to write	word
+audio/te/sleep.mp3	నిద్రపోవడం	nidrapovadam	to sleep	word
+audio/te/run.mp3	పరిగెత్తడం	parigettadam	to run	word
+audio/te/swim.mp3	ఈదడం	eedadam	to swim	word
+audio/te/play_friend.mp3	నేను నా స్నేహితుడితో ఆడుకుంటాను.	nenu naa snehituditho aadukuntaanu.	I play with my friend.	phrase
+audio/te/come_here.mp3	ఇక్కడికి రా!	ikkadiki raa!	Come here!	phrase
+audio/te/lets_go.mp3	పదండి వెళ్దాం!	padandi veldaam!	Let's go!	phrase
+audio/te/like_swim.mp3	నాకు ఈదడం అంటే ఇష్టం.	naaku eedadam ante ishtam.	I like to swim.	phrase
+audio/te/sun.mp3	సూర్యుడు	sooryudu	sun	word
+audio/te/moon.mp3	చంద్రుడు	chandrudu	moon	word
+audio/te/star.mp3	నక్షత్రం	nakshatram	star	word
+audio/te/rain.mp3	వర్షం	varsham	rain	word
+audio/te/tree.mp3	చెట్టు	chettu	tree	word
+audio/te/flower.mp3	పువ్వు	puvvu	flower	word
+audio/te/sea.mp3	సముద్రం	samudram	sea	word
+audio/te/mountain.mp3	కొండ	konda	mountain	word
+audio/te/cloud.mp3	మేఘం	megham	cloud	word
+audio/te/snow.mp3	మంచు	manchu	snow	word
+audio/te/raining.mp3	వర్షం పడుతోంది.	varsham padutondi.	It is raining.	phrase
+audio/te/sun_hot.mp3	ఎండ వేడిగా ఉంది.	enda vedigaa undi.	The sun is hot.	phrase
+audio/te/see_moon.mp3	నేను చంద్రుణ్ణి చూస్తున్నాను.	nenu chandrunni choostunnaanu.	I see the moon.	phrase
+audio/te/big.mp3	పెద్ద	pedda	big	word
+audio/te/small.mp3	చిన్న	chinna	small	word
+audio/te/happy.mp3	సంతోషం	santosham	happy	word
+audio/te/sad.mp3	బాధ	baadha	sad	word
+audio/te/hot.mp3	వేడి	vedi	hot	word
+audio/te/cold.mp3	చల్లని	challani	cold	word
+audio/te/good.mp3	మంచి	manchi	good	word
+audio/te/bad.mp3	చెడు	chedu	bad	word
+audio/te/fast.mp3	వేగంగా	vegangaa	fast	word
+audio/te/slow.mp3	నెమ్మదిగా	nemmadigaa	slow	word
+audio/te/happy_me.mp3	నేను సంతోషంగా ఉన్నాను.	nenu santoshangaa unnaanu.	I am happy.	phrase
+audio/te/dog_fast.mp3	నా కుక్క వేగంగా పరిగెడుతుంది.	naa kukka vegangaa parigedutundi.	My dog is fast.	phrase
+audio/te/cold_today.mp3	ఈరోజు చల్లగా ఉంది.	eeroju challagaa undi.	It is cold today.	phrase
+audio/te/today.mp3	ఈరోజు	eeroju	today	word
+audio/te/tomorrow.mp3	రేపు	repu	tomorrow	word
+audio/te/yesterday.mp3	నిన్న	ninna	yesterday	word
+audio/te/morning.mp3	ఉదయం	udayam	morning	word
+audio/te/night.mp3	రాత్రి	raatri	night	word
+audio/te/day.mp3	రోజు	roju	day	word
+audio/te/week.mp3	వారం	vaaram	week	word
+audio/te/sunday.mp3	ఆదివారం	aadivaaram	Sunday	word
+audio/te/monday.mp3	సోమవారం	somavaaram	Monday	word
+audio/te/saturday.mp3	శనివారం	shanivaaram	Saturday	word
+audio/te/today_monday.mp3	ఈరోజు సోమవారం.	eeroju somavaaram.	Today is Monday.	phrase
+audio/te/see_tomorrow.mp3	రేపు కలుద్దాం.	repu kaluddaam.	See you tomorrow.	phrase
+audio/te/sleep_night.mp3	నేను రాత్రి నిద్రపోతాను.	nenu raatri nidrapotaanu.	I sleep at night.	phrase
+audio/te/L_c05.mp3	అ	a	letter అ	letter
+audio/te/L_c06.mp3	ఆ	aa	letter ఆ	letter
+audio/te/L_c07.mp3	ఇ	i	letter ఇ	letter
+audio/te/L_c08.mp3	ఈ	ee	letter ఈ	letter
+audio/te/L_c09.mp3	ఉ	u	letter ఉ	letter
+audio/te/L_c0a.mp3	ఊ	oo	letter ఊ	letter
+audio/te/L_c0b.mp3	ఋ	ru	letter ఋ	letter
+audio/te/L_c0e.mp3	ఎ	e	letter ఎ	letter
+audio/te/L_c0f.mp3	ఏ	ē	letter ఏ	letter
+audio/te/L_c10.mp3	ఐ	ai	letter ఐ	letter
+audio/te/L_c12.mp3	ఒ	o	letter ఒ	letter
+audio/te/L_c13.mp3	ఓ	ō	letter ఓ	letter
+audio/te/L_c14.mp3	ఔ	au	letter ఔ	letter
+audio/te/L_c05-c02.mp3	అం	am	letter అం	letter
+audio/te/L_c05-c03.mp3	అః	aha	letter అః	letter
+audio/te/L_c15.mp3	క	ka	letter క	letter
+audio/te/L_c16.mp3	ఖ	kha	letter ఖ	letter
+audio/te/L_c17.mp3	గ	ga	letter గ	letter
+audio/te/L_c18.mp3	ఘ	gha	letter ఘ	letter
+audio/te/L_c19.mp3	ఙ	nga	letter ఙ	letter
+audio/te/L_c1a.mp3	చ	cha	letter చ	letter
+audio/te/L_c1b.mp3	ఛ	chha	letter ఛ	letter
+audio/te/L_c1c.mp3	జ	ja	letter జ	letter
+audio/te/L_c1d.mp3	ఝ	jha	letter ఝ	letter
+audio/te/L_c1e.mp3	ఞ	nya	letter ఞ	letter
+audio/te/L_c1f.mp3	ట	ṭa	letter ట	letter
+audio/te/L_c20.mp3	ఠ	ṭha	letter ఠ	letter
+audio/te/L_c21.mp3	డ	ḍa	letter డ	letter
+audio/te/L_c22.mp3	ఢ	ḍha	letter ఢ	letter
+audio/te/L_c23.mp3	ణ	ṇa	letter ణ	letter
+audio/te/L_c24.mp3	త	ta	letter త	letter
+audio/te/L_c25.mp3	థ	tha	letter థ	letter
+audio/te/L_c26.mp3	ద	da	letter ద	letter
+audio/te/L_c27.mp3	ధ	dha	letter ధ	letter
+audio/te/L_c28.mp3	న	na	letter న	letter
+audio/te/L_c2a.mp3	ప	pa	letter ప	letter
+audio/te/L_c2b.mp3	ఫ	pha	letter ఫ	letter
+audio/te/L_c2c.mp3	బ	ba	letter బ	letter
+audio/te/L_c2d.mp3	భ	bha	letter భ	letter
+audio/te/L_c2e.mp3	మ	ma	letter మ	letter
+audio/te/L_c2f.mp3	య	ya	letter య	letter
+audio/te/L_c30.mp3	ర	ra	letter ర	letter
+audio/te/L_c32.mp3	ల	la	letter ల	letter
+audio/te/L_c35.mp3	వ	va	letter వ	letter
+audio/te/L_c36.mp3	శ	sha	letter శ	letter
+audio/te/L_c37.mp3	ష	ṣha	letter ష	letter
+audio/te/L_c38.mp3	స	sa	letter స	letter
+audio/te/L_c39.mp3	హ	ha	letter హ	letter
+audio/te/L_c33.mp3	ళ	ḷa	letter ళ	letter
+audio/te/L_c15-c4d-c37.mp3	క్ష	ksha	letter క్ష	letter
+audio/te/L_c31.mp3	ఱ	ṟa	letter ఱ	letter

@@ -1,0 +1,207 @@
+file	say	transliteration	english	kind
+audio/ml/hello.mp3	നമസ്കാരം	namaskaaram	hello	word
+audio/ml/goodbye.mp3	പോയിട്ട് വരാം	poyittu varaam	goodbye	word
+audio/ml/thanks.mp3	നന്ദി	nandi	thank you	word
+audio/ml/please.mp3	ദയവായി	dayavaayi	please	word
+audio/ml/yes.mp3	അതെ	athe	yes	word
+audio/ml/no.mp3	ഇല്ല	illa	no	word
+audio/ml/sorry.mp3	ക്ഷമിക്കണം	kshamikkanam	sorry	word
+audio/ml/friend.mp3	കൂട്ടുകാരൻ	koottukaaran	friend	word
+audio/ml/good_morning.mp3	സുപ്രഭാതം	suprabhaatham	good morning	word
+audio/ml/good_night.mp3	ശുഭരാത്രി	shubharaathri	good night	word
+audio/ml/how_are_you.mp3	നിങ്ങൾക്ക് സുഖമാണോ?	ningalkku sukhamaano?	How are you?	phrase
+audio/ml/i_am_fine.mp3	എനിക്ക് സുഖമാണ്.	enikku sukhamaanu.	I am fine.	phrase
+audio/ml/whats_your_name.mp3	നിങ്ങളുടെ പേര് എന്താണ്?	ningalude peru enthaanu?	What is your name?	phrase
+audio/ml/my_name.mp3	എന്റെ പേര് ലിയോ.	ente peru Leo.	My name is Leo.	phrase
+audio/ml/mother.mp3	അമ്മ	amma	mother	word
+audio/ml/father.mp3	അച്ഛൻ	achchan	father	word
+audio/ml/brother.mp3	ചേട്ടൻ	chettan	brother	word
+audio/ml/sister.mp3	ചേച്ചി	chechi	sister	word
+audio/ml/grandmother.mp3	അമ്മൂമ്മ	ammoomma	grandmother	word
+audio/ml/grandfather.mp3	അപ്പൂപ്പൻ	appooppan	grandfather	word
+audio/ml/baby.mp3	വാവ	vaava	baby	word
+audio/ml/family.mp3	കുടുംബം	kudumbam	family	word
+audio/ml/this_is_mother.mp3	ഇത് എന്റെ അമ്മയാണ്.	ithu ente ammayaanu.	This is my mother.	phrase
+audio/ml/love_family.mp3	ഞാൻ എന്റെ കുടുംബത്തെ സ്നേഹിക്കുന്നു.	njaan ente kudumbaththe snehikkunnu.	I love my family.	phrase
+audio/ml/have_brother.mp3	എനിക്ക് ഒരു ചേട്ടനുണ്ട്.	enikku oru chettanundu.	I have a brother.	phrase
+audio/ml/one.mp3	ഒന്ന്	onnu	one	word
+audio/ml/two.mp3	രണ്ട്	randu	two	word
+audio/ml/three.mp3	മൂന്ന്	moonnu	three	word
+audio/ml/four.mp3	നാല്	naalu	four	word
+audio/ml/five.mp3	അഞ്ച്	anju	five	word
+audio/ml/six.mp3	ആറ്	aaru	six	word
+audio/ml/seven.mp3	ഏഴ്	ezhu	seven	word
+audio/ml/eight.mp3	എട്ട്	ettu	eight	word
+audio/ml/nine.mp3	ഒമ്പത്	ombathu	nine	word
+audio/ml/ten.mp3	പത്ത്	paththu	ten	word
+audio/ml/age.mp3	എനിക്ക് ഒമ്പത് വയസ്സായി.	enikku ombathu vayassaayi.	I am nine years old.	phrase
+audio/ml/three_friends.mp3	എനിക്ക് മൂന്ന് കൂട്ടുകാരുണ്ട്.	enikku moonnu koottukaarundu.	I have three friends.	phrase
+audio/ml/red.mp3	ചുവപ്പ്	chuvappu	red	word
+audio/ml/blue.mp3	നീല	neela	blue	word
+audio/ml/green.mp3	പച്ച	pachcha	green	word
+audio/ml/yellow.mp3	മഞ്ഞ	manja	yellow	word
+audio/ml/black.mp3	കറുപ്പ്	karuppu	black	word
+audio/ml/white.mp3	വെള്ള	vella	white	word
+audio/ml/orange.mp3	ഓറഞ്ച്	oranju	orange	word
+audio/ml/pink.mp3	പിങ്ക്	pink	pink	word
+audio/ml/purple.mp3	ഊത	ootha	purple	word
+audio/ml/brown.mp3	തവിട്ട്	thavittu	brown	word
+audio/ml/sky_blue.mp3	ആകാശം നീലയാണ്.	aakaasham neelayaanu.	The sky is blue.	phrase
+audio/ml/like_green.mp3	എനിക്ക് പച്ച നിറം ഇഷ്ടമാണ്.	enikku pachcha niram ishtamaanu.	I like green.	phrase
+audio/ml/apple_red.mp3	ആപ്പിൾ ചുവന്നതാണ്.	aappil chuvannathaanu.	The apple is red.	phrase
+audio/ml/dog.mp3	നായ	naaya	dog	word
+audio/ml/cat.mp3	പൂച്ച	poochcha	cat	word
+audio/ml/dolphin.mp3	ഡോൾഫിൻ	dolphin	dolphin	word
+audio/ml/fish.mp3	മീൻ	meen	fish	word
+audio/ml/bird.mp3	പക്ഷി	pakshi	bird	word
+audio/ml/elephant.mp3	ആന	aana	elephant	word
+audio/ml/lion.mp3	സിംഹം	simham	lion	word
+audio/ml/monkey.mp3	കുരങ്ങ്	kurangu	monkey	word
+audio/ml/cow.mp3	പശു	pashu	cow	word
+audio/ml/turtle.mp3	ആമ	aama	turtle	word
+audio/ml/like_dolphins.mp3	എനിക്ക് ഡോൾഫിനുകളെ ഇഷ്ടമാണ്.	enikku dolphinukale ishtamaanu.	I like dolphins.	phrase
+audio/ml/cat_milk.mp3	പൂച്ച പാൽ കുടിക്കുന്നു.	poochcha paal kudikkunnu.	The cat drinks milk.	phrase
+audio/ml/dog_runs.mp3	നായ ഓടുന്നു.	naaya odunnu.	The dog runs.	phrase
+audio/ml/water.mp3	വെള്ളം	vellam	water	word
+audio/ml/milk.mp3	പാൽ	paal	milk	word
+audio/ml/rice.mp3	ചോറ്	choru	rice	word
+audio/ml/bread.mp3	റൊട്ടി	rotti	bread	word
+audio/ml/apple.mp3	ആപ്പിൾ	aappil	apple	word
+audio/ml/banana.mp3	പഴം	pazham	banana	word
+audio/ml/mango.mp3	മാമ്പഴം	maambazham	mango	word
+audio/ml/egg.mp3	മുട്ട	mutta	egg	word
+audio/ml/juice.mp3	ജ്യൂസ്	jyoos	juice	word
+audio/ml/ice_cream.mp3	ഐസ്ക്രീം	aiskreem	ice cream	word
+audio/ml/eat_rice.mp3	ഞാൻ ചോറ് കഴിക്കുന്നു.	njaan choru kazhikkunnu.	I eat rice.	phrase
+audio/ml/drink_water.mp3	ഞാൻ വെള്ളം കുടിക്കുന്നു.	njaan vellam kudikkunnu.	I drink water.	phrase
+audio/ml/hungry.mp3	എനിക്ക് വിശക്കുന്നു.	enikku vishakkunnu.	I am hungry.	phrase
+audio/ml/want_icecream.mp3	എനിക്ക് ഐസ്ക്രീം വേണം.	enikku aiskreem venam.	I want ice cream.	phrase
+audio/ml/head.mp3	തല	thala	head	word
+audio/ml/eye.mp3	കണ്ണ്	kannu	eye	word
+audio/ml/ear.mp3	ചെവി	chevi	ear	word
+audio/ml/nose.mp3	മൂക്ക്	mookku	nose	word
+audio/ml/mouth.mp3	വായ	vaaya	mouth	word
+audio/ml/hand.mp3	കൈ	kai	hand	word
+audio/ml/foot.mp3	കാൽ	kaal	foot	word
+audio/ml/hair.mp3	മുടി	mudi	hair	word
+audio/ml/tooth.mp3	പല്ല്	pallu	tooth	word
+audio/ml/face.mp3	മുഖം	mukham	face	word
+audio/ml/two_eyes.mp3	എനിക്ക് രണ്ട് കണ്ണുകളുണ്ട്.	enikku randu kannukalundu.	I have two eyes.	phrase
+audio/ml/wash_hands.mp3	കൈ കഴുകൂ.	kai kazhukoo.	Wash your hands.	phrase
+audio/ml/hair_black.mp3	എന്റെ മുടി കറുത്തതാണ്.	ente mudi karuththathaanu.	My hair is black.	phrase
+audio/ml/house.mp3	വീട്	veedu	house	word
+audio/ml/school.mp3	സ്കൂൾ	skool	school	word
+audio/ml/book.mp3	പുസ്തകം	pusthakam	book	word
+audio/ml/pen.mp3	പേന	pena	pen	word
+audio/ml/teacher.mp3	ടീച്ചർ	teechar	teacher	word
+audio/ml/chair.mp3	കസേര	kasera	chair	word
+audio/ml/door.mp3	വാതിൽ	vaathil	door	word
+audio/ml/ball.mp3	പന്ത്	panthu	ball	word
+audio/ml/bag.mp3	ബാഗ്	baag	bag	word
+audio/ml/computer.mp3	കമ്പ്യൂട്ടർ	kampyoottar	computer	word
+audio/ml/go_school.mp3	ഞാൻ സ്കൂളിൽ പോകുന്നു.	njaan skoolil pokunnu.	I go to school.	phrase
+audio/ml/my_book.mp3	ഇത് എന്റെ പുസ്തകമാണ്.	ithu ente pusthakamaanu.	This is my book.	phrase
+audio/ml/where_bag.mp3	എന്റെ ബാഗ് എവിടെ?	ente baag evide?	Where is my bag?	phrase
+audio/ml/eat.mp3	കഴിക്കുക	kazhikkuka	to eat	word
+audio/ml/drink.mp3	കുടിക്കുക	kudikkuka	to drink	word
+audio/ml/go.mp3	പോകുക	pokuka	to go	word
+audio/ml/come.mp3	വരുക	varuka	to come	word
+audio/ml/play.mp3	കളിക്കുക	kalikkuka	to play	word
+audio/ml/read.mp3	വായിക്കുക	vaayikkuka	to read	word
+audio/ml/write.mp3	എഴുതുക	ezhuthuka	to write	word
+audio/ml/sleep.mp3	ഉറങ്ങുക	uranguka	to sleep	word
+audio/ml/run.mp3	ഓടുക	oduka	to run	word
+audio/ml/swim.mp3	നീന്തുക	neenthuka	to swim	word
+audio/ml/play_friend.mp3	ഞാൻ എന്റെ കൂട്ടുകാരനോടൊപ്പം കളിക്കുന്നു.	njaan ente koottukaaranodoppam kalikkunnu.	I play with my friend.	phrase
+audio/ml/come_here.mp3	ഇവിടെ വാ!	ivide vaa!	Come here!	phrase
+audio/ml/lets_go.mp3	നമുക്ക് പോകാം!	namukku pokaam!	Let's go!	phrase
+audio/ml/like_swim.mp3	എനിക്ക് നീന്താൻ ഇഷ്ടമാണ്.	enikku neenthaan ishtamaanu.	I like to swim.	phrase
+audio/ml/sun.mp3	സൂര്യൻ	sooryan	sun	word
+audio/ml/moon.mp3	ചന്ദ്രൻ	chandran	moon	word
+audio/ml/star.mp3	നക്ഷത്രം	nakshathram	star	word
+audio/ml/rain.mp3	മഴ	mazha	rain	word
+audio/ml/tree.mp3	മരം	maram	tree	word
+audio/ml/flower.mp3	പൂവ്	poovu	flower	word
+audio/ml/sea.mp3	കടൽ	kadal	sea	word
+audio/ml/mountain.mp3	മല	mala	mountain	word
+audio/ml/cloud.mp3	മേഘം	megham	cloud	word
+audio/ml/snow.mp3	മഞ്ഞ്	manju	snow	word
+audio/ml/raining.mp3	മഴ പെയ്യുന്നു.	mazha peyyunnu.	It is raining.	phrase
+audio/ml/sun_hot.mp3	വെയിലിന് നല്ല ചൂടാണ്.	veyilinu nalla choodaanu.	The sun is hot.	phrase
+audio/ml/see_moon.mp3	ഞാൻ ചന്ദ്രനെ കാണുന്നു.	njaan chandrane kaanunnu.	I see the moon.	phrase
+audio/ml/big.mp3	വലിയ	valiya	big	word
+audio/ml/small.mp3	ചെറിയ	cheriya	small	word
+audio/ml/happy.mp3	സന്തോഷം	santhosham	happy	word
+audio/ml/sad.mp3	സങ്കടം	sankadam	sad	word
+audio/ml/hot.mp3	ചൂട്	choodu	hot	word
+audio/ml/cold.mp3	തണുപ്പ്	thanuppu	cold	word
+audio/ml/good.mp3	നല്ല	nalla	good	word
+audio/ml/bad.mp3	മോശം	mosham	bad	word
+audio/ml/fast.mp3	വേഗത്തിൽ	vegaththil	fast	word
+audio/ml/slow.mp3	പതുക്കെ	pathukke	slow	word
+audio/ml/happy_me.mp3	എനിക്ക് സന്തോഷമാണ്.	enikku santhoshamaanu.	I am happy.	phrase
+audio/ml/dog_fast.mp3	എന്റെ നായ വേഗത്തിൽ ഓടുന്നു.	ente naaya vegaththil odunnu.	My dog is fast.	phrase
+audio/ml/cold_today.mp3	ഇന്ന് തണുപ്പാണ്.	innu thanuppaanu.	It is cold today.	phrase
+audio/ml/today.mp3	ഇന്ന്	innu	today	word
+audio/ml/tomorrow.mp3	നാളെ	naale	tomorrow	word
+audio/ml/yesterday.mp3	ഇന്നലെ	innale	yesterday	word
+audio/ml/morning.mp3	രാവിലെ	raavile	morning	word
+audio/ml/night.mp3	രാത്രി	raathri	night	word
+audio/ml/day.mp3	ദിവസം	divasam	day	word
+audio/ml/week.mp3	ആഴ്ച	aazhcha	week	word
+audio/ml/sunday.mp3	ഞായറാഴ്ച	njaayaraazhcha	Sunday	word
+audio/ml/monday.mp3	തിങ്കളാഴ്ച	thinkalaazhcha	Monday	word
+audio/ml/saturday.mp3	ശനിയാഴ്ച	shaniyaazhcha	Saturday	word
+audio/ml/today_monday.mp3	ഇന്ന് തിങ്കളാഴ്ചയാണ്.	innu thinkalaazhchayaanu.	Today is Monday.	phrase
+audio/ml/see_tomorrow.mp3	നാളെ കാണാം.	naale kaanaam.	See you tomorrow.	phrase
+audio/ml/sleep_night.mp3	ഞാൻ രാത്രി ഉറങ്ങുന്നു.	njaan raathri urangunnu.	I sleep at night.	phrase
+audio/ml/L_d05.mp3	അ	a	letter അ	letter
+audio/ml/L_d06.mp3	ആ	aa	letter ആ	letter
+audio/ml/L_d07.mp3	ഇ	i	letter ഇ	letter
+audio/ml/L_d08.mp3	ഈ	ee	letter ഈ	letter
+audio/ml/L_d09.mp3	ഉ	u	letter ഉ	letter
+audio/ml/L_d0a.mp3	ഊ	oo	letter ഊ	letter
+audio/ml/L_d0b.mp3	ഋ	ru	letter ഋ	letter
+audio/ml/L_d0e.mp3	എ	e	letter എ	letter
+audio/ml/L_d0f.mp3	ഏ	ē	letter ഏ	letter
+audio/ml/L_d10.mp3	ഐ	ai	letter ഐ	letter
+audio/ml/L_d12.mp3	ഒ	o	letter ഒ	letter
+audio/ml/L_d13.mp3	ഓ	ō	letter ഓ	letter
+audio/ml/L_d14.mp3	ഔ	au	letter ഔ	letter
+audio/ml/L_d05-d02.mp3	അം	am	letter അം	letter
+audio/ml/L_d15.mp3	ക	ka	letter ക	letter
+audio/ml/L_d16.mp3	ഖ	kha	letter ഖ	letter
+audio/ml/L_d17.mp3	ഗ	ga	letter ഗ	letter
+audio/ml/L_d18.mp3	ഘ	gha	letter ഘ	letter
+audio/ml/L_d19.mp3	ങ	nga	letter ങ	letter
+audio/ml/L_d1a.mp3	ച	cha	letter ച	letter
+audio/ml/L_d1b.mp3	ഛ	chha	letter ഛ	letter
+audio/ml/L_d1c.mp3	ജ	ja	letter ജ	letter
+audio/ml/L_d1d.mp3	ഝ	jha	letter ഝ	letter
+audio/ml/L_d1e.mp3	ഞ	nya	letter ഞ	letter
+audio/ml/L_d1f.mp3	ട	ṭa	letter ട	letter
+audio/ml/L_d20.mp3	ഠ	ṭha	letter ഠ	letter
+audio/ml/L_d21.mp3	ഡ	ḍa	letter ഡ	letter
+audio/ml/L_d22.mp3	ഢ	ḍha	letter ഢ	letter
+audio/ml/L_d23.mp3	ണ	ṇa	letter ണ	letter
+audio/ml/L_d24.mp3	ത	tha	letter ത	letter
+audio/ml/L_d25.mp3	ഥ	thha	letter ഥ	letter
+audio/ml/L_d26.mp3	ദ	da	letter ദ	letter
+audio/ml/L_d27.mp3	ധ	dha	letter ധ	letter
+audio/ml/L_d28.mp3	ന	na	letter ന	letter
+audio/ml/L_d2a.mp3	പ	pa	letter പ	letter
+audio/ml/L_d2b.mp3	ഫ	pha	letter ഫ	letter
+audio/ml/L_d2c.mp3	ബ	ba	letter ബ	letter
+audio/ml/L_d2d.mp3	ഭ	bha	letter ഭ	letter
+audio/ml/L_d2e.mp3	മ	ma	letter മ	letter
+audio/ml/L_d2f.mp3	യ	ya	letter യ	letter
+audio/ml/L_d30.mp3	ര	ra	letter ര	letter
+audio/ml/L_d32.mp3	ല	la	letter ല	letter
+audio/ml/L_d35.mp3	വ	va	letter വ	letter
+audio/ml/L_d36.mp3	ശ	sha	letter ശ	letter
+audio/ml/L_d37.mp3	ഷ	ṣha	letter ഷ	letter
+audio/ml/L_d38.mp3	സ	sa	letter സ	letter
+audio/ml/L_d39.mp3	ഹ	ha	letter ഹ	letter
+audio/ml/L_d33.mp3	ള	ḷa	letter ള	letter
+audio/ml/L_d34.mp3	ഴ	zha	letter ഴ	letter
+audio/ml/L_d31.mp3	റ	ṟa	letter റ	letter

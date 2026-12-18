@@ -10,7 +10,7 @@ import { load, save as saveState, exportBackup, importBackup, askPersist } from 
 import * as A from './audio.js';
 import { tiki } from './mascot.js';
 
-export const VERSION = '1.1.0';
+export const VERSION = '1.2.0';
 let S = load();
 const UI = { screen: 'main', tab: 'learn', sheet: null, lesson: null, results: null, ob: { step: 0, name: '', lang: null, goal: 20 }, parent: null, scrollToCurrent: true, toast: null };
 let app;
@@ -282,7 +282,7 @@ function renderSheet() {
     const t = (key, label, desc) => `<label class="toggle"><span><b>${label}</b><small>${desc}</small></span><input type="checkbox" data-set="${key}" ${S.settings[key] ? 'checked' : ''}></label>`;
     inner = `<h2>⚙️ Settings</h2>
       ${t('sound', 'Sound effects', 'Dings and chimes')}
-      ${t('translit', 'Show English letters', 'Helps you read తెలుగు, हिन्दी, 日本語, 中文 and 한국어')}
+      ${t('translit', 'Show English letters', 'Helps you read తెలుగు, தமிழ், മലയാളം, ಕನ್ನಡ, हिन्दी, 日本語, 中文 and 한국어')}
       ${t('speak', 'Speaking exercises', 'Uses the microphone')}
       ${t('slowAudio', 'Slow voice', 'Words are said slowly')}
       <h3>Daily goal</h3><div class="seg">${[10, 20, 30, 50].map(g => `<button class="${S.goal === g ? 'on' : ''}" data-act="setGoal" data-arg="${g}">${g} XP</button>`).join('')}</div>
@@ -534,10 +534,10 @@ function renderParent() {
     const src = A.voiceSource(l, voicePref(l.code));
     const vs = A.voicesFor(l);
     const desc = src === 'device' ? `Device voice: ${esc(vs[0]?.name || '')}${vs.length > 1 ? ` (+${vs.length - 1} more)` : ''}`
-      : src === 'robot' ? 'Built-in Telugu voice' : 'No voice for this language on this device';
+      : src === 'robot' ? `Built-in ${esc(l.name)} voice clips` : 'No voice for this language on this device';
     const rec = P.recCounts?.[l.code] || 0;
     return `<div class="vrow"><span class="badge" style="--c:${l.color}">${l.badge}</span><div><b>${esc(l.name)}</b><small>${desc}${rec ? ` · ${rec} recorded by you` : ''}</small>
-      ${l.bundledAudio && vs.length ? `<div class="seg mini">${['auto', 'robot'].map(p => `<button class="${voicePref(l.code) === p ? 'on' : ''}" data-act="voicePref" data-arg="${l.code}:${p}">${p === 'auto' ? 'Device voice' : 'Telugu voice'}</button>`).join('')}</div>` : ''}</div>
+      ${l.bundledAudio && vs.length ? `<div class="seg mini">${['auto', 'robot'].map(p => `<button class="${voicePref(l.code) === p ? 'on' : ''}" data-act="voicePref" data-arg="${l.code}:${p}">${p === 'auto' ? 'Device voice' : 'Voice clips'}</button>`).join('')}</div>` : ''}</div>
       <button class="btn small" data-act="recordLang" data-arg="${l.code}">🎙️ Record</button></div>`;
   }).join('');
   const t = (key, label, desc) => `<label class="toggle"><span><b>${label}</b><small>${desc}</small></span><input type="checkbox" data-set="${key}" ${S.settings[key] ? 'checked' : ''}></label>`;
@@ -553,7 +553,7 @@ function renderParent() {
       <div class="row"><button class="btn" data-act="exportData">⬇️ Save backup file</button>
       <label class="btn">⬆️ Load backup file<input type="file" accept="application/json,.json" id="importFile" hidden></label></div></section>
     <section><h2>Start over</h2><button class="btn danger" data-act="askReset">Erase all progress</button></section>
-    <section><h2>About</h2><p class="sub">WordWaves ${VERSION}. An original language game with Tiki the sea turtle. Lessons are written for beginners; they have not yet been checked by native speakers of every language, so tell us if something sounds wrong. Telugu uses a natural built-in voice, so it works on iPad and iPhone, which have no Telugu system voice. Your own recordings are still used first.</p></section>
+    <section><h2>About</h2><p class="sub">WordWaves ${VERSION}. An original language game with Tiki the sea turtle. Lessons are written for beginners; they have not yet been checked by native speakers of every language, so tell us if something sounds wrong. Telugu, and any language with voice clips in the app, uses those clips, so it works on iPad and iPhone even without a system voice for it. Your own recordings are still used first.</p></section>
   </div>`;
 }
 function renderRecorder() {

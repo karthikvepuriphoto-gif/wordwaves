@@ -1,0 +1,207 @@
+file	say	transliteration	english	kind
+audio/kn/hello.mp3	ನಮಸ್ಕಾರ	namaskaara	hello	word
+audio/kn/goodbye.mp3	ಹೋಗಿ ಬರುತ್ತೇನೆ	hogi baruttene	goodbye	word
+audio/kn/thanks.mp3	ಧನ್ಯವಾದಗಳು	dhanyavaadagalu	thank you	word
+audio/kn/please.mp3	ದಯವಿಟ್ಟು	dayavittu	please	word
+audio/kn/yes.mp3	ಹೌದು	haudu	yes	word
+audio/kn/no.mp3	ಇಲ್ಲ	illa	no	word
+audio/kn/sorry.mp3	ಕ್ಷಮಿಸಿ	kshamisi	sorry	word
+audio/kn/friend.mp3	ಸ್ನೇಹಿತ	snehita	friend	word
+audio/kn/good_morning.mp3	ಶುಭೋದಯ	shubhodaya	good morning	word
+audio/kn/good_night.mp3	ಶುಭ ರಾತ್ರಿ	shubha raatri	good night	word
+audio/kn/how_are_you.mp3	ನೀವು ಹೇಗಿದ್ದೀರಿ?	neevu hegiddeeri?	How are you?	phrase
+audio/kn/i_am_fine.mp3	ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ.	naanu chennaagiddene.	I am fine.	phrase
+audio/kn/whats_your_name.mp3	ನಿಮ್ಮ ಹೆಸರು ಏನು?	nimma hesaru enu?	What is your name?	phrase
+audio/kn/my_name.mp3	ನನ್ನ ಹೆಸರು ಲಿಯೋ.	nanna hesaru Leo.	My name is Leo.	phrase
+audio/kn/mother.mp3	ಅಮ್ಮ	amma	mother	word
+audio/kn/father.mp3	ಅಪ್ಪ	appa	father	word
+audio/kn/brother.mp3	ಅಣ್ಣ	aṇṇa	brother	word
+audio/kn/sister.mp3	ಅಕ್ಕ	akka	sister	word
+audio/kn/grandmother.mp3	ಅಜ್ಜಿ	ajji	grandmother	word
+audio/kn/grandfather.mp3	ಅಜ್ಜ	ajja	grandfather	word
+audio/kn/baby.mp3	ಪಾಪು	paapu	baby	word
+audio/kn/family.mp3	ಕುಟುಂಬ	kutumba	family	word
+audio/kn/this_is_mother.mp3	ಇವರು ನನ್ನ ಅಮ್ಮ.	ivaru nanna amma.	This is my mother.	phrase
+audio/kn/love_family.mp3	ನಾನು ನನ್ನ ಕುಟುಂಬವನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ.	naanu nanna kutumbavannu preetisuttene.	I love my family.	phrase
+audio/kn/have_brother.mp3	ನನಗೆ ಒಬ್ಬ ಅಣ್ಣ ಇದ್ದಾನೆ.	nanage obba aṇṇa iddaane.	I have a brother.	phrase
+audio/kn/one.mp3	ಒಂದು	ondu	one	word
+audio/kn/two.mp3	ಎರಡು	eradu	two	word
+audio/kn/three.mp3	ಮೂರು	mooru	three	word
+audio/kn/four.mp3	ನಾಲ್ಕು	naalku	four	word
+audio/kn/five.mp3	ಐದು	aidu	five	word
+audio/kn/six.mp3	ಆರು	aaru	six	word
+audio/kn/seven.mp3	ಏಳು	elu	seven	word
+audio/kn/eight.mp3	ಎಂಟು	entu	eight	word
+audio/kn/nine.mp3	ಒಂಬತ್ತು	ombattu	nine	word
+audio/kn/ten.mp3	ಹತ್ತು	hattu	ten	word
+audio/kn/age.mp3	ನನಗೆ ಒಂಬತ್ತು ವರ್ಷ.	nanage ombattu varsha.	I am nine years old.	phrase
+audio/kn/three_friends.mp3	ನನಗೆ ಮೂವರು ಸ್ನೇಹಿತರಿದ್ದಾರೆ.	nanage moovaru snehitariddaare.	I have three friends.	phrase
+audio/kn/red.mp3	ಕೆಂಪು	kempu	red	word
+audio/kn/blue.mp3	ನೀಲಿ	neeli	blue	word
+audio/kn/green.mp3	ಹಸಿರು	hasiru	green	word
+audio/kn/yellow.mp3	ಹಳದಿ	haladi	yellow	word
+audio/kn/black.mp3	ಕಪ್ಪು	kappu	black	word
+audio/kn/white.mp3	ಬಿಳಿ	bili	white	word
+audio/kn/orange.mp3	ಕಿತ್ತಳೆ	kittale	orange	word
+audio/kn/pink.mp3	ಗುಲಾಬಿ	gulaabi	pink	word
+audio/kn/purple.mp3	ನೇರಳೆ	nerale	purple	word
+audio/kn/brown.mp3	ಕಂದು	kandu	brown	word
+audio/kn/sky_blue.mp3	ಆಕಾಶ ನೀಲಿಯಾಗಿದೆ.	aakaasha neeliyaagide.	The sky is blue.	phrase
+audio/kn/like_green.mp3	ನನಗೆ ಹಸಿರು ಬಣ್ಣ ಇಷ್ಟ.	nanage hasiru banna ishta.	I like green.	phrase
+audio/kn/apple_red.mp3	ಸೇಬು ಕೆಂಪಾಗಿದೆ.	sebu kempaagide.	The apple is red.	phrase
+audio/kn/dog.mp3	ನಾಯಿ	naayi	dog	word
+audio/kn/cat.mp3	ಬೆಕ್ಕು	bekku	cat	word
+audio/kn/dolphin.mp3	ಡಾಲ್ಫಿನ್	daalphin	dolphin	word
+audio/kn/fish.mp3	ಮೀನು	meenu	fish	word
+audio/kn/bird.mp3	ಹಕ್ಕಿ	hakki	bird	word
+audio/kn/elephant.mp3	ಆನೆ	aane	elephant	word
+audio/kn/lion.mp3	ಸಿಂಹ	simha	lion	word
+audio/kn/monkey.mp3	ಕೋತಿ	koti	monkey	word
+audio/kn/cow.mp3	ಹಸು	hasu	cow	word
+audio/kn/turtle.mp3	ಆಮೆ	aame	turtle	word
+audio/kn/like_dolphins.mp3	ನನಗೆ ಡಾಲ್ಫಿನ್‌ಗಳು ಇಷ್ಟ.	nanage daalphingalu ishta.	I like dolphins.	phrase
+audio/kn/cat_milk.mp3	ಬೆಕ್ಕು ಹಾಲು ಕುಡಿಯುತ್ತದೆ.	bekku haalu kudiyuttade.	The cat drinks milk.	phrase
+audio/kn/dog_runs.mp3	ನಾಯಿ ಓಡುತ್ತದೆ.	naayi oḍuttade.	The dog runs.	phrase
+audio/kn/water.mp3	ನೀರು	neeru	water	word
+audio/kn/milk.mp3	ಹಾಲು	haalu	milk	word
+audio/kn/rice.mp3	ಅನ್ನ	anna	rice	word
+audio/kn/bread.mp3	ಬ್ರೆಡ್	bred	bread	word
+audio/kn/apple.mp3	ಸೇಬು	sebu	apple	word
+audio/kn/banana.mp3	ಬಾಳೆಹಣ್ಣು	baalehannu	banana	word
+audio/kn/mango.mp3	ಮಾವಿನಹಣ್ಣು	maavinahannu	mango	word
+audio/kn/egg.mp3	ಮೊಟ್ಟೆ	motte	egg	word
+audio/kn/juice.mp3	ಹಣ್ಣಿನ ರಸ	hannina rasa	juice	word
+audio/kn/ice_cream.mp3	ಐಸ್ ಕ್ರೀಮ್	ais kreem	ice cream	word
+audio/kn/eat_rice.mp3	ನಾನು ಅನ್ನ ತಿನ್ನುತ್ತೇನೆ.	naanu anna tinnuttene.	I eat rice.	phrase
+audio/kn/drink_water.mp3	ನಾನು ನೀರು ಕುಡಿಯುತ್ತೇನೆ.	naanu neeru kudiyuttene.	I drink water.	phrase
+audio/kn/hungry.mp3	ನನಗೆ ಹಸಿವಾಗಿದೆ.	nanage hasivaagide.	I am hungry.	phrase
+audio/kn/want_icecream.mp3	ನನಗೆ ಐಸ್ ಕ್ರೀಮ್ ಬೇಕು.	nanage ais kreem beku.	I want ice cream.	phrase
+audio/kn/head.mp3	ತಲೆ	tale	head	word
+audio/kn/eye.mp3	ಕಣ್ಣು	kannu	eye	word
+audio/kn/ear.mp3	ಕಿವಿ	kivi	ear	word
+audio/kn/nose.mp3	ಮೂಗು	moogu	nose	word
+audio/kn/mouth.mp3	ಬಾಯಿ	baayi	mouth	word
+audio/kn/hand.mp3	ಕೈ	kai	hand	word
+audio/kn/foot.mp3	ಕಾಲು	kaalu	foot	word
+audio/kn/hair.mp3	ಕೂದಲು	koodalu	hair	word
+audio/kn/tooth.mp3	ಹಲ್ಲು	hallu	tooth	word
+audio/kn/face.mp3	ಮುಖ	mukha	face	word
+audio/kn/two_eyes.mp3	ನನಗೆ ಎರಡು ಕಣ್ಣುಗಳಿವೆ.	nanage eradu kannugalive.	I have two eyes.	phrase
+audio/kn/wash_hands.mp3	ಕೈ ತೊಳೆದುಕೋ.	kai toleduko.	Wash your hands.	phrase
+audio/kn/hair_black.mp3	ನನ್ನ ಕೂದಲು ಕಪ್ಪಾಗಿದೆ.	nanna koodalu kappaagide.	My hair is black.	phrase
+audio/kn/house.mp3	ಮನೆ	mane	house	word
+audio/kn/school.mp3	ಶಾಲೆ	shaale	school	word
+audio/kn/book.mp3	ಪುಸ್ತಕ	pustaka	book	word
+audio/kn/pen.mp3	ಪೆನ್ನು	pennu	pen	word
+audio/kn/teacher.mp3	ಶಿಕ್ಷಕ	shikshaka	teacher	word
+audio/kn/chair.mp3	ಕುರ್ಚಿ	kurchi	chair	word
+audio/kn/door.mp3	ಬಾಗಿಲು	baagilu	door	word
+audio/kn/ball.mp3	ಚೆಂಡು	chendu	ball	word
+audio/kn/bag.mp3	ಚೀಲ	cheela	bag	word
+audio/kn/computer.mp3	ಕಂಪ್ಯೂಟರ್	kampyootar	computer	word
+audio/kn/go_school.mp3	ನಾನು ಶಾಲೆಗೆ ಹೋಗುತ್ತೇನೆ.	naanu shaalege hoguttene.	I go to school.	phrase
+audio/kn/my_book.mp3	ಇದು ನನ್ನ ಪುಸ್ತಕ.	idu nanna pustaka.	This is my book.	phrase
+audio/kn/where_bag.mp3	ನನ್ನ ಚೀಲ ಎಲ್ಲಿದೆ?	nanna cheela ellide?	Where is my bag?	phrase
+audio/kn/eat.mp3	ತಿನ್ನುವುದು	tinnuvudu	to eat	word
+audio/kn/drink.mp3	ಕುಡಿಯುವುದು	kudiyuvudu	to drink	word
+audio/kn/go.mp3	ಹೋಗುವುದು	hoguvudu	to go	word
+audio/kn/come.mp3	ಬರುವುದು	baruvudu	to come	word
+audio/kn/play.mp3	ಆಡುವುದು	aaduvudu	to play	word
+audio/kn/read.mp3	ಓದುವುದು	oduvudu	to read	word
+audio/kn/write.mp3	ಬರೆಯುವುದು	bareyuvudu	to write	word
+audio/kn/sleep.mp3	ಮಲಗುವುದು	malaguvudu	to sleep	word
+audio/kn/run.mp3	ಓಡುವುದು	oḍuvudu	to run	word
+audio/kn/swim.mp3	ಈಜುವುದು	eejuvudu	to swim	word
+audio/kn/play_friend.mp3	ನಾನು ನನ್ನ ಸ್ನೇಹಿತನ ಜೊತೆ ಆಡುತ್ತೇನೆ.	naanu nanna snehitana jote aaduttene.	I play with my friend.	phrase
+audio/kn/come_here.mp3	ಇಲ್ಲಿ ಬಾ!	illi baa!	Come here!	phrase
+audio/kn/lets_go.mp3	ಹೋಗೋಣ ಬಾ!	hogona baa!	Let's go!	phrase
+audio/kn/like_swim.mp3	ನನಗೆ ಈಜುವುದು ಇಷ್ಟ.	nanage eejuvudu ishta.	I like to swim.	phrase
+audio/kn/sun.mp3	ಸೂರ್ಯ	soorya	sun	word
+audio/kn/moon.mp3	ಚಂದ್ರ	chandra	moon	word
+audio/kn/star.mp3	ನಕ್ಷತ್ರ	nakshatra	star	word
+audio/kn/rain.mp3	ಮಳೆ	male	rain	word
+audio/kn/tree.mp3	ಮರ	mara	tree	word
+audio/kn/flower.mp3	ಹೂವು	hoovu	flower	word
+audio/kn/sea.mp3	ಸಮುದ್ರ	samudra	sea	word
+audio/kn/mountain.mp3	ಬೆಟ್ಟ	betta	mountain	word
+audio/kn/cloud.mp3	ಮೋಡ	moda	cloud	word
+audio/kn/snow.mp3	ಹಿಮ	hima	snow	word
+audio/kn/raining.mp3	ಮಳೆ ಬರುತ್ತಿದೆ.	male baruttide.	It is raining.	phrase
+audio/kn/sun_hot.mp3	ಬಿಸಿಲು ತುಂಬಾ ಬಿಸಿಯಾಗಿದೆ.	bisilu tumbaa bisiyaagide.	The sun is hot.	phrase
+audio/kn/see_moon.mp3	ನಾನು ಚಂದ್ರನನ್ನು ನೋಡುತ್ತಿದ್ದೇನೆ.	naanu chandranannu noduttiddene.	I see the moon.	phrase
+audio/kn/big.mp3	ದೊಡ್ಡ	dodda	big	word
+audio/kn/small.mp3	ಚಿಕ್ಕ	chikka	small	word
+audio/kn/happy.mp3	ಸಂತೋಷ	santosha	happy	word
+audio/kn/sad.mp3	ದುಃಖ	duhkha	sad	word
+audio/kn/hot.mp3	ಬಿಸಿ	bisi	hot	word
+audio/kn/cold.mp3	ತಣ್ಣಗೆ	tannage	cold	word
+audio/kn/good.mp3	ಒಳ್ಳೆಯ	olleya	good	word
+audio/kn/bad.mp3	ಕೆಟ್ಟ	ketta	bad	word
+audio/kn/fast.mp3	ವೇಗವಾಗಿ	vegavaagi	fast	word
+audio/kn/slow.mp3	ನಿಧಾನವಾಗಿ	nidhaanavaagi	slow	word
+audio/kn/happy_me.mp3	ನನಗೆ ಸಂತೋಷವಾಗಿದೆ.	nanage santoshavaagide.	I am happy.	phrase
+audio/kn/dog_fast.mp3	ನನ್ನ ನಾಯಿ ವೇಗವಾಗಿ ಓಡುತ್ತದೆ.	nanna naayi vegavaagi oḍuttade.	My dog is fast.	phrase
+audio/kn/cold_today.mp3	ಇಂದು ಚಳಿ ಇದೆ.	indu chali ide.	It is cold today.	phrase
+audio/kn/today.mp3	ಇಂದು	indu	today	word
+audio/kn/tomorrow.mp3	ನಾಳೆ	naale	tomorrow	word
+audio/kn/yesterday.mp3	ನಿನ್ನೆ	ninne	yesterday	word
+audio/kn/morning.mp3	ಬೆಳಿಗ್ಗೆ	beligge	morning	word
+audio/kn/night.mp3	ರಾತ್ರಿ	raatri	night	word
+audio/kn/day.mp3	ದಿನ	dina	day	word
+audio/kn/week.mp3	ವಾರ	vaara	week	word
+audio/kn/sunday.mp3	ಭಾನುವಾರ	bhaanuvaara	Sunday	word
+audio/kn/monday.mp3	ಸೋಮವಾರ	somavaara	Monday	word
+audio/kn/saturday.mp3	ಶನಿವಾರ	shanivaara	Saturday	word
+audio/kn/today_monday.mp3	ಇಂದು ಸೋಮವಾರ.	indu somavaara.	Today is Monday.	phrase
+audio/kn/see_tomorrow.mp3	ನಾಳೆ ಸಿಗೋಣ.	naale sigona.	See you tomorrow.	phrase
+audio/kn/sleep_night.mp3	ನಾನು ರಾತ್ರಿ ಮಲಗುತ್ತೇನೆ.	naanu raatri malaguttene.	I sleep at night.	phrase
+audio/kn/L_c85.mp3	ಅ	a	letter ಅ	letter
+audio/kn/L_c86.mp3	ಆ	aa	letter ಆ	letter
+audio/kn/L_c87.mp3	ಇ	i	letter ಇ	letter
+audio/kn/L_c88.mp3	ಈ	ee	letter ಈ	letter
+audio/kn/L_c89.mp3	ಉ	u	letter ಉ	letter
+audio/kn/L_c8a.mp3	ಊ	oo	letter ಊ	letter
+audio/kn/L_c8b.mp3	ಋ	ru	letter ಋ	letter
+audio/kn/L_c8e.mp3	ಎ	e	letter ಎ	letter
+audio/kn/L_c8f.mp3	ಏ	ē	letter ಏ	letter
+audio/kn/L_c90.mp3	ಐ	ai	letter ಐ	letter
+audio/kn/L_c92.mp3	ಒ	o	letter ಒ	letter
+audio/kn/L_c93.mp3	ಓ	ō	letter ಓ	letter
+audio/kn/L_c94.mp3	ಔ	au	letter ಔ	letter
+audio/kn/L_c85-c82.mp3	ಅಂ	am	letter ಅಂ	letter
+audio/kn/L_c85-c83.mp3	ಅಃ	aha	letter ಅಃ	letter
+audio/kn/L_c95.mp3	ಕ	ka	letter ಕ	letter
+audio/kn/L_c96.mp3	ಖ	kha	letter ಖ	letter
+audio/kn/L_c97.mp3	ಗ	ga	letter ಗ	letter
+audio/kn/L_c98.mp3	ಘ	gha	letter ಘ	letter
+audio/kn/L_c99.mp3	ಙ	nga	letter ಙ	letter
+audio/kn/L_c9a.mp3	ಚ	cha	letter ಚ	letter
+audio/kn/L_c9b.mp3	ಛ	chha	letter ಛ	letter
+audio/kn/L_c9c.mp3	ಜ	ja	letter ಜ	letter
+audio/kn/L_c9d.mp3	ಝ	jha	letter ಝ	letter
+audio/kn/L_c9e.mp3	ಞ	nya	letter ಞ	letter
+audio/kn/L_c9f.mp3	ಟ	ṭa	letter ಟ	letter
+audio/kn/L_ca0.mp3	ಠ	ṭha	letter ಠ	letter
+audio/kn/L_ca1.mp3	ಡ	ḍa	letter ಡ	letter
+audio/kn/L_ca2.mp3	ಢ	ḍha	letter ಢ	letter
+audio/kn/L_ca3.mp3	ಣ	ṇa	letter ಣ	letter
+audio/kn/L_ca4.mp3	ತ	ta	letter ತ	letter
+audio/kn/L_ca5.mp3	ಥ	tha	letter ಥ	letter
+audio/kn/L_ca6.mp3	ದ	da	letter ದ	letter
+audio/kn/L_ca7.mp3	ಧ	dha	letter ಧ	letter
+audio/kn/L_ca8.mp3	ನ	na	letter ನ	letter
+audio/kn/L_caa.mp3	ಪ	pa	letter ಪ	letter
+audio/kn/L_cab.mp3	ಫ	pha	letter ಫ	letter
+audio/kn/L_cac.mp3	ಬ	ba	letter ಬ	letter
+audio/kn/L_cad.mp3	ಭ	bha	letter ಭ	letter
+audio/kn/L_cae.mp3	ಮ	ma	letter ಮ	letter
+audio/kn/L_caf.mp3	ಯ	ya	letter ಯ	letter
+audio/kn/L_cb0.mp3	ರ	ra	letter ರ	letter
+audio/kn/L_cb2.mp3	ಲ	la	letter ಲ	letter
+audio/kn/L_cb5.mp3	ವ	va	letter ವ	letter
+audio/kn/L_cb6.mp3	ಶ	sha	letter ಶ	letter
+audio/kn/L_cb7.mp3	ಷ	ṣha	letter ಷ	letter
+audio/kn/L_cb8.mp3	ಸ	sa	letter ಸ	letter
+audio/kn/L_cb9.mp3	ಹ	ha	letter ಹ	letter
+audio/kn/L_cb3.mp3	ಳ	ḷa	letter ಳ	letter
+audio/kn/L_c95-ccd-cb7.mp3	ಕ್ಷ	ksha	letter ಕ್ಷ	letter
