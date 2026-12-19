@@ -1,0 +1,206 @@
+file	say	transliteration	english	kind
+audio/mr/hello.mp3	नमस्कार	namaskaar	hello	word
+audio/mr/goodbye.mp3	पुन्हा भेटू	punhaa bhetoo	goodbye	word
+audio/mr/thanks.mp3	धन्यवाद	dhanyavaad	thank you	word
+audio/mr/please.mp3	कृपया	krupayaa	please	word
+audio/mr/yes.mp3	हो	ho	yes	word
+audio/mr/no.mp3	नाही	naahi	no	word
+audio/mr/sorry.mp3	माफ करा	maaf karaa	sorry	word
+audio/mr/friend.mp3	मित्र	mitra	friend	word
+audio/mr/good_morning.mp3	सुप्रभात	suprabhaat	good morning	word
+audio/mr/good_night.mp3	शुभ रात्री	shubh raatri	good night	word
+audio/mr/how_are_you.mp3	तुम्ही कसे आहात?	tumhi kase aahaat?	How are you?	phrase
+audio/mr/i_am_fine.mp3	मी छान आहे.	mee chhaan aahe.	I am fine.	phrase
+audio/mr/whats_your_name.mp3	तुमचे नाव काय आहे?	tumche naav kaay aahe?	What is your name?	phrase
+audio/mr/my_name.mp3	माझे नाव लिओ आहे.	maajhe naav Leo aahe.	My name is Leo.	phrase
+audio/mr/mother.mp3	आई	aai	mother	word
+audio/mr/father.mp3	बाबा	baabaa	father	word
+audio/mr/brother.mp3	भाऊ	bhaau	brother	word
+audio/mr/sister.mp3	बहीण	baheen	sister	word
+audio/mr/grandmother.mp3	आजी	aaji	grandmother	word
+audio/mr/grandfather.mp3	आजोबा	aajobaa	grandfather	word
+audio/mr/baby.mp3	बाळ	baal	baby	word
+audio/mr/family.mp3	कुटुंब	kutumb	family	word
+audio/mr/this_is_mother.mp3	ही माझी आई आहे.	hee maajhi aai aahe.	This is my mother.	phrase
+audio/mr/love_family.mp3	माझे माझ्या कुटुंबावर प्रेम आहे.	maajhe maajhyaa kutumbaavar prem aahe.	I love my family.	phrase
+audio/mr/have_brother.mp3	मला एक भाऊ आहे.	malaa ek bhaau aahe.	I have a brother.	phrase
+audio/mr/one.mp3	एक	ek	one	word
+audio/mr/two.mp3	दोन	don	two	word
+audio/mr/three.mp3	तीन	teen	three	word
+audio/mr/four.mp3	चार	chaar	four	word
+audio/mr/five.mp3	पाच	paach	five	word
+audio/mr/six.mp3	सहा	sahaa	six	word
+audio/mr/seven.mp3	सात	saat	seven	word
+audio/mr/eight.mp3	आठ	aath	eight	word
+audio/mr/nine.mp3	नऊ	nau	nine	word
+audio/mr/ten.mp3	दहा	dahaa	ten	word
+audio/mr/age.mp3	मी नऊ वर्षांचा आहे.	mee nau varshaanchaa aahe.	I am nine years old.	phrase
+audio/mr/three_friends.mp3	मला तीन मित्र आहेत.	malaa teen mitra aahet.	I have three friends.	phrase
+audio/mr/red.mp3	लाल	laal	red	word
+audio/mr/blue.mp3	निळा	nilaa	blue	word
+audio/mr/green.mp3	हिरवा	hirvaa	green	word
+audio/mr/yellow.mp3	पिवळा	pivlaa	yellow	word
+audio/mr/black.mp3	काळा	kaalaa	black	word
+audio/mr/white.mp3	पांढरा	paandharaa	white	word
+audio/mr/orange.mp3	नारिंगी	naaringi	orange	word
+audio/mr/pink.mp3	गुलाबी	gulaabi	pink	word
+audio/mr/purple.mp3	जांभळा	jaambhlaa	purple	word
+audio/mr/brown.mp3	तपकिरी	tapkiri	brown	word
+audio/mr/sky_blue.mp3	आकाश निळे आहे.	aakaash nile aahe.	The sky is blue.	phrase
+audio/mr/like_green.mp3	मला हिरवा रंग आवडतो.	malaa hirvaa rang aavadto.	I like green.	phrase
+audio/mr/apple_red.mp3	सफरचंद लाल आहे.	safarchand laal aahe.	The apple is red.	phrase
+audio/mr/dog.mp3	कुत्रा	kutraa	dog	word
+audio/mr/cat.mp3	मांजर	maanjar	cat	word
+audio/mr/dolphin.mp3	डॉल्फिन	dolphin	dolphin	word
+audio/mr/fish.mp3	मासा	maasaa	fish	word
+audio/mr/bird.mp3	पक्षी	pakshi	bird	word
+audio/mr/elephant.mp3	हत्ती	hatti	elephant	word
+audio/mr/lion.mp3	सिंह	sinha	lion	word
+audio/mr/monkey.mp3	माकड	maakad	monkey	word
+audio/mr/cow.mp3	गाय	gaay	cow	word
+audio/mr/turtle.mp3	कासव	kaasav	turtle	word
+audio/mr/like_dolphins.mp3	मला डॉल्फिन आवडतात.	malaa dolphin aavadtaat.	I like dolphins.	phrase
+audio/mr/cat_milk.mp3	मांजर दूध पिते.	maanjar doodh pite.	The cat drinks milk.	phrase
+audio/mr/dog_runs.mp3	कुत्रा पळतो.	kutraa palto.	The dog runs.	phrase
+audio/mr/water.mp3	पाणी	paani	water	word
+audio/mr/milk.mp3	दूध	doodh	milk	word
+audio/mr/rice.mp3	भात	bhaat	rice	word
+audio/mr/bread.mp3	पाव	paav	bread	word
+audio/mr/apple.mp3	सफरचंद	safarchand	apple	word
+audio/mr/banana.mp3	केळे	kele	banana	word
+audio/mr/mango.mp3	आंबा	aambaa	mango	word
+audio/mr/egg.mp3	अंडे	ande	egg	word
+audio/mr/juice.mp3	रस	ras	juice	word
+audio/mr/ice_cream.mp3	आईस्क्रीम	aaiskreem	ice cream	word
+audio/mr/eat_rice.mp3	मी भात खातो.	mee bhaat khaato.	I eat rice.	phrase
+audio/mr/drink_water.mp3	मी पाणी पितो.	mee paani pito.	I drink water.	phrase
+audio/mr/hungry.mp3	मला भूक लागली आहे.	malaa bhook laagli aahe.	I am hungry.	phrase
+audio/mr/want_icecream.mp3	मला आईस्क्रीम हवे आहे.	malaa aaiskreem have aahe.	I want ice cream.	phrase
+audio/mr/head.mp3	डोके	doke	head	word
+audio/mr/eye.mp3	डोळा	dolaa	eye	word
+audio/mr/ear.mp3	कान	kaan	ear	word
+audio/mr/nose.mp3	नाक	naak	nose	word
+audio/mr/mouth.mp3	तोंड	tond	mouth	word
+audio/mr/hand.mp3	हात	haat	hand	word
+audio/mr/foot.mp3	पाय	paay	foot	word
+audio/mr/hair.mp3	केस	kes	hair	word
+audio/mr/tooth.mp3	दात	daat	tooth	word
+audio/mr/face.mp3	चेहरा	chehraa	face	word
+audio/mr/two_eyes.mp3	मला दोन डोळे आहेत.	malaa don dole aahet.	I have two eyes.	phrase
+audio/mr/wash_hands.mp3	हात धू.	haat dhoo.	Wash your hands.	phrase
+audio/mr/hair_black.mp3	माझे केस काळे आहेत.	maajhe kes kaale aahet.	My hair is black.	phrase
+audio/mr/house.mp3	घर	ghar	house	word
+audio/mr/school.mp3	शाळा	shaalaa	school	word
+audio/mr/book.mp3	पुस्तक	pustak	book	word
+audio/mr/pen.mp3	पेन	pen	pen	word
+audio/mr/teacher.mp3	शिक्षक	shikshak	teacher	word
+audio/mr/chair.mp3	खुर्ची	khurchi	chair	word
+audio/mr/door.mp3	दार	daar	door	word
+audio/mr/ball.mp3	चेंडू	chendoo	ball	word
+audio/mr/bag.mp3	पिशवी	pishvi	bag	word
+audio/mr/computer.mp3	संगणक	sanganak	computer	word
+audio/mr/go_school.mp3	मी शाळेत जातो.	mee shaalet jaato.	I go to school.	phrase
+audio/mr/my_book.mp3	हे माझे पुस्तक आहे.	he maajhe pustak aahe.	This is my book.	phrase
+audio/mr/where_bag.mp3	माझी पिशवी कुठे आहे?	maajhi pishvi kuthe aahe?	Where is my bag?	phrase
+audio/mr/eat.mp3	खाणे	khaane	to eat	word
+audio/mr/drink.mp3	पिणे	pine	to drink	word
+audio/mr/go.mp3	जाणे	jaane	to go	word
+audio/mr/come.mp3	येणे	yene	to come	word
+audio/mr/play.mp3	खेळणे	khelne	to play	word
+audio/mr/read.mp3	वाचणे	vaachne	to read	word
+audio/mr/write.mp3	लिहिणे	lihine	to write	word
+audio/mr/sleep.mp3	झोपणे	jhopne	to sleep	word
+audio/mr/run.mp3	पळणे	palne	to run	word
+audio/mr/swim.mp3	पोहणे	pohne	to swim	word
+audio/mr/play_friend.mp3	मी माझ्या मित्राबरोबर खेळतो.	mee maajhyaa mitraabarobar khelto.	I play with my friend.	phrase
+audio/mr/come_here.mp3	इकडे ये!	ikade ye!	Come here!	phrase
+audio/mr/lets_go.mp3	चला जाऊया!	chalaa jaauyaa!	Let's go!	phrase
+audio/mr/like_swim.mp3	मला पोहायला आवडते.	malaa pohaayalaa aavadte.	I like to swim.	phrase
+audio/mr/sun.mp3	सूर्य	soorya	sun	word
+audio/mr/moon.mp3	चंद्र	chandra	moon	word
+audio/mr/star.mp3	तारा	taaraa	star	word
+audio/mr/rain.mp3	पाऊस	paaus	rain	word
+audio/mr/tree.mp3	झाड	jhaad	tree	word
+audio/mr/flower.mp3	फूल	phool	flower	word
+audio/mr/sea.mp3	समुद्र	samudra	sea	word
+audio/mr/mountain.mp3	डोंगर	dongar	mountain	word
+audio/mr/cloud.mp3	ढग	dhag	cloud	word
+audio/mr/snow.mp3	बर्फ	barf	snow	word
+audio/mr/raining.mp3	पाऊस पडत आहे.	paaus padat aahe.	It is raining.	phrase
+audio/mr/sun_hot.mp3	ऊन खूप गरम आहे.	oon khoop garam aahe.	The sun is hot.	phrase
+audio/mr/see_moon.mp3	मी चंद्र पाहतो.	mee chandra paahto.	I see the moon.	phrase
+audio/mr/big.mp3	मोठा	mothaa	big	word
+audio/mr/small.mp3	लहान	lahaan	small	word
+audio/mr/happy.mp3	आनंद	aanand	happy	word
+audio/mr/sad.mp3	दुःख	duhkha	sad	word
+audio/mr/hot.mp3	गरम	garam	hot	word
+audio/mr/cold.mp3	थंड	thand	cold	word
+audio/mr/good.mp3	चांगला	chaanglaa	good	word
+audio/mr/bad.mp3	वाईट	vaait	bad	word
+audio/mr/fast.mp3	वेगाने	vegaane	fast	word
+audio/mr/slow.mp3	हळू	halu	slow	word
+audio/mr/happy_me.mp3	मी आनंदी आहे.	mee aanandi aahe.	I am happy.	phrase
+audio/mr/dog_fast.mp3	माझा कुत्रा वेगाने पळतो.	maajhaa kutraa vegaane palto.	My dog is fast.	phrase
+audio/mr/cold_today.mp3	आज थंडी आहे.	aaj thandi aahe.	It is cold today.	phrase
+audio/mr/today.mp3	आज	aaj	today	word
+audio/mr/tomorrow.mp3	उद्या	udyaa	tomorrow	word
+audio/mr/yesterday.mp3	काल	kaal	yesterday	word
+audio/mr/morning.mp3	सकाळ	sakaal	morning	word
+audio/mr/night.mp3	रात्र	raatra	night	word
+audio/mr/day.mp3	दिवस	divas	day	word
+audio/mr/week.mp3	आठवडा	aathavdaa	week	word
+audio/mr/sunday.mp3	रविवार	ravivaar	Sunday	word
+audio/mr/monday.mp3	सोमवार	somvaar	Monday	word
+audio/mr/saturday.mp3	शनिवार	shanivaar	Saturday	word
+audio/mr/today_monday.mp3	आज सोमवार आहे.	aaj somvaar aahe.	Today is Monday.	phrase
+audio/mr/see_tomorrow.mp3	उद्या भेटू.	udyaa bhetoo.	See you tomorrow.	phrase
+audio/mr/sleep_night.mp3	मी रात्री झोपतो.	mee raatri jhopto.	I sleep at night.	phrase
+audio/mr/L_905.mp3	अ	a	letter अ	letter
+audio/mr/L_906.mp3	आ	aa	letter आ	letter
+audio/mr/L_907.mp3	इ	i	letter इ	letter
+audio/mr/L_908.mp3	ई	ee	letter ई	letter
+audio/mr/L_909.mp3	उ	u	letter उ	letter
+audio/mr/L_90a.mp3	ऊ	oo	letter ऊ	letter
+audio/mr/L_90b.mp3	ऋ	ru	letter ऋ	letter
+audio/mr/L_90f.mp3	ए	e	letter ए	letter
+audio/mr/L_910.mp3	ऐ	ai	letter ऐ	letter
+audio/mr/L_913.mp3	ओ	o	letter ओ	letter
+audio/mr/L_914.mp3	औ	au	letter औ	letter
+audio/mr/L_905-902.mp3	अं	am	letter अं	letter
+audio/mr/L_905-903.mp3	अः	aha	letter अः	letter
+audio/mr/L_915.mp3	क	ka	letter क	letter
+audio/mr/L_916.mp3	ख	kha	letter ख	letter
+audio/mr/L_917.mp3	ग	ga	letter ग	letter
+audio/mr/L_918.mp3	घ	gha	letter घ	letter
+audio/mr/L_919.mp3	ङ	nga	letter ङ	letter
+audio/mr/L_91a.mp3	च	cha	letter च	letter
+audio/mr/L_91b.mp3	छ	chha	letter छ	letter
+audio/mr/L_91c.mp3	ज	ja	letter ज	letter
+audio/mr/L_91d.mp3	झ	jha	letter झ	letter
+audio/mr/L_91e.mp3	ञ	nya	letter ञ	letter
+audio/mr/L_91f.mp3	ट	ṭa	letter ट	letter
+audio/mr/L_920.mp3	ठ	ṭha	letter ठ	letter
+audio/mr/L_921.mp3	ड	ḍa	letter ड	letter
+audio/mr/L_922.mp3	ढ	ḍha	letter ढ	letter
+audio/mr/L_923.mp3	ण	ṇa	letter ण	letter
+audio/mr/L_924.mp3	त	ta	letter त	letter
+audio/mr/L_925.mp3	थ	tha	letter थ	letter
+audio/mr/L_926.mp3	द	da	letter द	letter
+audio/mr/L_927.mp3	ध	dha	letter ध	letter
+audio/mr/L_928.mp3	न	na	letter न	letter
+audio/mr/L_92a.mp3	प	pa	letter प	letter
+audio/mr/L_92b.mp3	फ	pha	letter फ	letter
+audio/mr/L_92c.mp3	ब	ba	letter ब	letter
+audio/mr/L_92d.mp3	भ	bha	letter भ	letter
+audio/mr/L_92e.mp3	म	ma	letter म	letter
+audio/mr/L_92f.mp3	य	ya	letter य	letter
+audio/mr/L_930.mp3	र	ra	letter र	letter
+audio/mr/L_932.mp3	ल	la	letter ल	letter
+audio/mr/L_935.mp3	व	va	letter व	letter
+audio/mr/L_936.mp3	श	sha	letter श	letter
+audio/mr/L_937.mp3	ष	ṣha	letter ष	letter
+audio/mr/L_938.mp3	स	sa	letter स	letter
+audio/mr/L_939.mp3	ह	ha	letter ह	letter
+audio/mr/L_933.mp3	ळ	ḷa	letter ळ	letter
+audio/mr/L_915-94d-937.mp3	क्ष	ksha	letter क्ष	letter
+audio/mr/L_91c-94d-91e.mp3	ज्ञ	dnya	letter ज्ञ	letter

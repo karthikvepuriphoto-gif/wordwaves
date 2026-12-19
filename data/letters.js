@@ -52,6 +52,19 @@ export const LETTERS = {
       { name: 'ಯ to ಳ', letters: [['ಯ', 'ya'], ['ರ', 'ra'], ['ಲ', 'la'], ['ವ', 'va'], ['ಶ', 'sha'], ['ಷ', 'ṣha'], ['ಸ', 'sa'], ['ಹ', 'ha'], ['ಳ', 'ḷa'], ['ಕ್ಷ', 'ksha']] },
     ],
   },
+  mr: {
+    title: 'Marathi letters (Devanagari)', tip: 'Marathi uses the same letters as Hindi, plus ळ (ḷa). ṭa, ḍa, ṇa with a dot: curl your tongue back.',
+    groups: [
+      { name: 'Vowels 1', letters: [['अ', 'a'], ['आ', 'aa'], ['इ', 'i'], ['ई', 'ee'], ['उ', 'u'], ['ऊ', 'oo']] },
+      { name: 'Vowels 2', letters: [['ऋ', 'ru'], ['ए', 'e'], ['ऐ', 'ai'], ['ओ', 'o'], ['औ', 'au'], ['अं', 'am'], ['अः', 'aha']] },
+      { name: 'क to ङ', letters: [['क', 'ka'], ['ख', 'kha'], ['ग', 'ga'], ['घ', 'gha'], ['ङ', 'nga']] },
+      { name: 'च to ञ', letters: [['च', 'cha'], ['छ', 'chha'], ['ज', 'ja'], ['झ', 'jha'], ['ञ', 'nya']] },
+      { name: 'ट to ण', letters: [['ट', 'ṭa'], ['ठ', 'ṭha'], ['ड', 'ḍa'], ['ढ', 'ḍha'], ['ण', 'ṇa']] },
+      { name: 'त to न', letters: [['त', 'ta'], ['थ', 'tha'], ['द', 'da'], ['ध', 'dha'], ['न', 'na']] },
+      { name: 'प to म', letters: [['प', 'pa'], ['फ', 'pha'], ['ब', 'ba'], ['भ', 'bha'], ['म', 'ma']] },
+      { name: 'य to ज्ञ', letters: [['य', 'ya'], ['र', 'ra'], ['ल', 'la'], ['व', 'va'], ['श', 'sha'], ['ष', 'ṣha'], ['स', 'sa'], ['ह', 'ha'], ['ळ', 'ḷa'], ['क्ष', 'ksha'], ['ज्ञ', 'dnya']] },
+    ],
+  },
   hi: {
     title: 'Hindi letters (Devanagari)', tip: 'ṭa, ḍa, ṇa with a dot: curl your tongue back. ta, da without a dot: tongue touches your teeth.',
     groups: [
