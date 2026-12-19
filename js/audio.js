@@ -1,4 +1,4 @@
-// Sound for WordWaves: device voices, bundled clips (Telugu), grown-up recordings, and little sound effects.
+// Sound for WordWaves: device voices, bundled clips, grown-up recordings, and little sound effects.
 const synth = typeof window !== 'undefined' ? window.speechSynthesis : null;
 let voices = [];
 let voicesReady = null;

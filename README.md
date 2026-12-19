@@ -41,8 +41,7 @@ Every language has the same 12 units: Say hello, My family, Numbers 1 to 10, Col
 
 1. **Your own recordings** come first. A grown-up can record any word in the Grown-ups area. Recordings stay on that device.
 2. **The device's own voice** (the browser's speech voices). iPads and iPhones have voices for Spanish, French, Hindi, German, Italian, Portuguese, Japanese, Chinese and Korean.
-3. **Telugu voice clips.** iPads and iPhones don't have a Telugu speech voice. WordWaves includes a sound clip for every Telugu word, phrase and letter (207 clips). They were made ahead of time with the neural voice Shruti (`te-IN-ShrutiNeural`) and are ordinary MP3 files, so they play on iPad Safari with no internet call and no API key. A grown-up's recording in the Grown-ups area is used instead of the clip for that word. If a device does have a Telugu voice, a grown-up can choose that or the built-in clips.
-4. **Tamil, Malayalam and Kannada clips** work the same way once their MP3 files are added. [AUDIO.md](AUDIO.md) lists every file and what it should say. Until then these languages play only a device voice if the device has one, or a grown-up's recordings, and leave out listening exercises.
+3. **Telugu, Tamil, Malayalam and Kannada voice clips.** iPads and iPhones don't have speech voices for these languages. WordWaves includes a sound clip for every word, phrase and letter: Telugu (207), Tamil (192), Malayalam (206) and Kannada (206). They were made ahead of time with Microsoft Edge neural voices (`te-IN-ShrutiNeural`, `ta-IN-PallaviNeural`, `ml-IN-SobhanaNeural`, `kn-IN-SapnaNeural`) and are ordinary MP3 files, so they play on iPad Safari with no internet call and no API key. A grown-up's recording in the Grown-ups area is used instead of the clip for that word. If a device does have a voice for the language, a grown-up can choose that or the built-in clips. [AUDIO.md](AUDIO.md) lists every file and what it should say.
 
 Speaking exercises use the browser's speech recognition where it exists. If it isn't there, or doesn't know the language, the child says it out loud and taps **I said it!**
 
@@ -80,4 +79,4 @@ Add them to a unit in `data/curriculum.js`, then add the translation to every fi
 
 ## Credits
 
-Code, art and Tiki: original for WordWaves. Telugu clips: pre-generated with the Microsoft Edge neural voice te-IN-ShrutiNeural through [edge-tts](https://github.com/rany2/edge-tts). The app does not contact that service while it is running.
+Code, art and Tiki: original for WordWaves. Voice clips: pre-generated with Microsoft Edge neural voices (te-IN-ShrutiNeural, ta-IN-PallaviNeural, ml-IN-SobhanaNeural, kn-IN-SapnaNeural) through [edge-tts](https://github.com/rany2/edge-tts). The app does not contact that service while it is running.

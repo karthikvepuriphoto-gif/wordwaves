@@ -152,6 +152,9 @@ for (const [name, size] of [['iPad', { width: 820, height: 1180, touch: true }],
     const { a, b } = main._test.UI.sheet; d.getElementById('gateIn').value = String(a * b);
     click(d, '[data-act="gateCheck"]'); assert.equal(main._test.UI.screen, 'parent');
     assert.ok(d.body.textContent.includes('Built-in Telugu voice'), 'Telugu shows its built-in voice when the device has none');
+    assert.ok(d.body.textContent.includes('Built-in Tamil voice'), 'Tamil shows its built-in voice when the device has none');
+    assert.ok(d.body.textContent.includes('Built-in Malayalam voice'), 'Malayalam shows its built-in voice when the device has none');
+    assert.ok(d.body.textContent.includes('Built-in Kannada voice'), 'Kannada shows its built-in voice when the device has none');
     assert.ok(d.body.textContent.includes('Your own recordings are always used first'));
     assert.ok(d.querySelector('[data-act="recordLang"]'), 'grown-ups can still record a voice');
     const hearts = d.querySelector('[data-set="hearts"]'); hearts.checked = false;
@@ -170,6 +173,19 @@ for (const [name, size] of [['iPad', { width: 820, height: 1180, touch: true }],
     while (main._test.UI.screen === 'lesson' && guard++ < 80) answerCurrent(env);
     assert.equal(main._test.UI.screen, 'result');
     assert.equal(main._test.S.stats.letters, 1);
+  });
+
+  test(`${name}: Tamil, Malayalam and Kannada play bundled voice clips`, async () => {
+    const env = await boot(size); const { d, main } = env;
+    main._test.S.onboarded = true;
+    for (const code of ['ta', 'ml', 'kn']) {
+      main._test.S.current = code; main._test.render();
+      click(d, '[data-act="tab"][data-arg="words"]');
+      click(d, '[data-act="sayItem"][data-arg="hello"]');
+      click(d, '[data-act="sayLetter"][data-arg="' + d.querySelector('.letter b').textContent + '"]');
+      assert.ok(env.played.some(u => typeof u === 'string' && u.includes(`audio/${code}/hello.mp3`)), `${code} hello clip was played`);
+      assert.ok(env.played.some(u => typeof u === 'string' && u.includes(`audio/${code}/L_`) && u.endsWith('.mp3')), `${code} letter clip was played`);
+    }
   });
 }
 
