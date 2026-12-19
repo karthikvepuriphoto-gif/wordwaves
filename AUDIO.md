@@ -1,7 +1,7 @@
 # Voice clips
 
 WordWaves plays a recorded MP3 for each word, phrase and letter of a language when the files are in `audio/<code>/`.
-iPads and iPhones have no system voice for Telugu, Tamil, Malayalam or Kannada, so these clips are how those languages talk.
+iPads and iPhones have no system voice for Telugu, Tamil, Malayalam, Kannada or Marathi, so these clips are how those languages talk.
 A grown-up's own recording (Grown-ups → Voices → Record) still plays first.
 
 | Language | Folder | Clips needed | Clips when this list was made |
@@ -10,6 +10,7 @@ A grown-up's own recording (Grown-ups → Voices → Record) still plays first.
 | Tamil | `audio/ta/` | 192 | 0 |
 | Malayalam | `audio/ml/` | 206 | 0 |
 | Kannada | `audio/kn/` | 206 | 0 |
+| Marathi | `audio/mr/` | 205 | 0 |
 
 ## How to add clips
 
@@ -648,3 +649,213 @@ Telugu already has all its clips. Its list is in `scripts/audio-lists/te.tsv` in
 | `L_cb9.mp3` | ಹ | ha | letter ಹ |
 | `L_cb3.mp3` | ಳ | ḷa | letter ಳ |
 | `L_c95-ccd-cb7.mp3` | ಕ್ಷ | ksha | letter ಕ್ಷ |
+
+## Marathi (मराठी): 205 clips
+
+| File | Say this | Sounds like | English |
+|---|---|---|---|
+| `hello.mp3` | नमस्कार | namaskaar | hello |
+| `goodbye.mp3` | पुन्हा भेटू | punhaa bhetoo | goodbye |
+| `thanks.mp3` | धन्यवाद | dhanyavaad | thank you |
+| `please.mp3` | कृपया | krupayaa | please |
+| `yes.mp3` | हो | ho | yes |
+| `no.mp3` | नाही | naahi | no |
+| `sorry.mp3` | माफ करा | maaf karaa | sorry |
+| `friend.mp3` | मित्र | mitra | friend |
+| `good_morning.mp3` | सुप्रभात | suprabhaat | good morning |
+| `good_night.mp3` | शुभ रात्री | shubh raatri | good night |
+| `how_are_you.mp3` | तुम्ही कसे आहात? | tumhi kase aahaat? | How are you? |
+| `i_am_fine.mp3` | मी छान आहे. | mee chhaan aahe. | I am fine. |
+| `whats_your_name.mp3` | तुमचे नाव काय आहे? | tumche naav kaay aahe? | What is your name? |
+| `my_name.mp3` | माझे नाव लिओ आहे. | maajhe naav Leo aahe. | My name is Leo. |
+| `mother.mp3` | आई | aai | mother |
+| `father.mp3` | बाबा | baabaa | father |
+| `brother.mp3` | भाऊ | bhaau | brother |
+| `sister.mp3` | बहीण | baheen | sister |
+| `grandmother.mp3` | आजी | aaji | grandmother |
+| `grandfather.mp3` | आजोबा | aajobaa | grandfather |
+| `baby.mp3` | बाळ | baal | baby |
+| `family.mp3` | कुटुंब | kutumb | family |
+| `this_is_mother.mp3` | ही माझी आई आहे. | hee maajhi aai aahe. | This is my mother. |
+| `love_family.mp3` | माझे माझ्या कुटुंबावर प्रेम आहे. | maajhe maajhyaa kutumbaavar prem aahe. | I love my family. |
+| `have_brother.mp3` | मला एक भाऊ आहे. | malaa ek bhaau aahe. | I have a brother. |
+| `one.mp3` | एक | ek | one |
+| `two.mp3` | दोन | don | two |
+| `three.mp3` | तीन | teen | three |
+| `four.mp3` | चार | chaar | four |
+| `five.mp3` | पाच | paach | five |
+| `six.mp3` | सहा | sahaa | six |
+| `seven.mp3` | सात | saat | seven |
+| `eight.mp3` | आठ | aath | eight |
+| `nine.mp3` | नऊ | nau | nine |
+| `ten.mp3` | दहा | dahaa | ten |
+| `age.mp3` | मी नऊ वर्षांचा आहे. | mee nau varshaanchaa aahe. | I am nine years old. |
+| `three_friends.mp3` | मला तीन मित्र आहेत. | malaa teen mitra aahet. | I have three friends. |
+| `red.mp3` | लाल | laal | red |
+| `blue.mp3` | निळा | nilaa | blue |
+| `green.mp3` | हिरवा | hirvaa | green |
+| `yellow.mp3` | पिवळा | pivlaa | yellow |
+| `black.mp3` | काळा | kaalaa | black |
+| `white.mp3` | पांढरा | paandharaa | white |
+| `orange.mp3` | नारिंगी | naaringi | orange |
+| `pink.mp3` | गुलाबी | gulaabi | pink |
+| `purple.mp3` | जांभळा | jaambhlaa | purple |
+| `brown.mp3` | तपकिरी | tapkiri | brown |
+| `sky_blue.mp3` | आकाश निळे आहे. | aakaash nile aahe. | The sky is blue. |
+| `like_green.mp3` | मला हिरवा रंग आवडतो. | malaa hirvaa rang aavadto. | I like green. |
+| `apple_red.mp3` | सफरचंद लाल आहे. | safarchand laal aahe. | The apple is red. |
+| `dog.mp3` | कुत्रा | kutraa | dog |
+| `cat.mp3` | मांजर | maanjar | cat |
+| `dolphin.mp3` | डॉल्फिन | dolphin | dolphin |
+| `fish.mp3` | मासा | maasaa | fish |
+| `bird.mp3` | पक्षी | pakshi | bird |
+| `elephant.mp3` | हत्ती | hatti | elephant |
+| `lion.mp3` | सिंह | sinha | lion |
+| `monkey.mp3` | माकड | maakad | monkey |
+| `cow.mp3` | गाय | gaay | cow |
+| `turtle.mp3` | कासव | kaasav | turtle |
+| `like_dolphins.mp3` | मला डॉल्फिन आवडतात. | malaa dolphin aavadtaat. | I like dolphins. |
+| `cat_milk.mp3` | मांजर दूध पिते. | maanjar doodh pite. | The cat drinks milk. |
+| `dog_runs.mp3` | कुत्रा पळतो. | kutraa palto. | The dog runs. |
+| `water.mp3` | पाणी | paani | water |
+| `milk.mp3` | दूध | doodh | milk |
+| `rice.mp3` | भात | bhaat | rice |
+| `bread.mp3` | पाव | paav | bread |
+| `apple.mp3` | सफरचंद | safarchand | apple |
+| `banana.mp3` | केळे | kele | banana |
+| `mango.mp3` | आंबा | aambaa | mango |
+| `egg.mp3` | अंडे | ande | egg |
+| `juice.mp3` | रस | ras | juice |
+| `ice_cream.mp3` | आईस्क्रीम | aaiskreem | ice cream |
+| `eat_rice.mp3` | मी भात खातो. | mee bhaat khaato. | I eat rice. |
+| `drink_water.mp3` | मी पाणी पितो. | mee paani pito. | I drink water. |
+| `hungry.mp3` | मला भूक लागली आहे. | malaa bhook laagli aahe. | I am hungry. |
+| `want_icecream.mp3` | मला आईस्क्रीम हवे आहे. | malaa aaiskreem have aahe. | I want ice cream. |
+| `head.mp3` | डोके | doke | head |
+| `eye.mp3` | डोळा | dolaa | eye |
+| `ear.mp3` | कान | kaan | ear |
+| `nose.mp3` | नाक | naak | nose |
+| `mouth.mp3` | तोंड | tond | mouth |
+| `hand.mp3` | हात | haat | hand |
+| `foot.mp3` | पाय | paay | foot |
+| `hair.mp3` | केस | kes | hair |
+| `tooth.mp3` | दात | daat | tooth |
+| `face.mp3` | चेहरा | chehraa | face |
+| `two_eyes.mp3` | मला दोन डोळे आहेत. | malaa don dole aahet. | I have two eyes. |
+| `wash_hands.mp3` | हात धू. | haat dhoo. | Wash your hands. |
+| `hair_black.mp3` | माझे केस काळे आहेत. | maajhe kes kaale aahet. | My hair is black. |
+| `house.mp3` | घर | ghar | house |
+| `school.mp3` | शाळा | shaalaa | school |
+| `book.mp3` | पुस्तक | pustak | book |
+| `pen.mp3` | पेन | pen | pen |
+| `teacher.mp3` | शिक्षक | shikshak | teacher |
+| `chair.mp3` | खुर्ची | khurchi | chair |
+| `door.mp3` | दार | daar | door |
+| `ball.mp3` | चेंडू | chendoo | ball |
+| `bag.mp3` | पिशवी | pishvi | bag |
+| `computer.mp3` | संगणक | sanganak | computer |
+| `go_school.mp3` | मी शाळेत जातो. | mee shaalet jaato. | I go to school. |
+| `my_book.mp3` | हे माझे पुस्तक आहे. | he maajhe pustak aahe. | This is my book. |
+| `where_bag.mp3` | माझी पिशवी कुठे आहे? | maajhi pishvi kuthe aahe? | Where is my bag? |
+| `eat.mp3` | खाणे | khaane | to eat |
+| `drink.mp3` | पिणे | pine | to drink |
+| `go.mp3` | जाणे | jaane | to go |
+| `come.mp3` | येणे | yene | to come |
+| `play.mp3` | खेळणे | khelne | to play |
+| `read.mp3` | वाचणे | vaachne | to read |
+| `write.mp3` | लिहिणे | lihine | to write |
+| `sleep.mp3` | झोपणे | jhopne | to sleep |
+| `run.mp3` | पळणे | palne | to run |
+| `swim.mp3` | पोहणे | pohne | to swim |
+| `play_friend.mp3` | मी माझ्या मित्राबरोबर खेळतो. | mee maajhyaa mitraabarobar khelto. | I play with my friend. |
+| `come_here.mp3` | इकडे ये! | ikade ye! | Come here! |
+| `lets_go.mp3` | चला जाऊया! | chalaa jaauyaa! | Let's go! |
+| `like_swim.mp3` | मला पोहायला आवडते. | malaa pohaayalaa aavadte. | I like to swim. |
+| `sun.mp3` | सूर्य | soorya | sun |
+| `moon.mp3` | चंद्र | chandra | moon |
+| `star.mp3` | तारा | taaraa | star |
+| `rain.mp3` | पाऊस | paaus | rain |
+| `tree.mp3` | झाड | jhaad | tree |
+| `flower.mp3` | फूल | phool | flower |
+| `sea.mp3` | समुद्र | samudra | sea |
+| `mountain.mp3` | डोंगर | dongar | mountain |
+| `cloud.mp3` | ढग | dhag | cloud |
+| `snow.mp3` | बर्फ | barf | snow |
+| `raining.mp3` | पाऊस पडत आहे. | paaus padat aahe. | It is raining. |
+| `sun_hot.mp3` | ऊन खूप गरम आहे. | oon khoop garam aahe. | The sun is hot. |
+| `see_moon.mp3` | मी चंद्र पाहतो. | mee chandra paahto. | I see the moon. |
+| `big.mp3` | मोठा | mothaa | big |
+| `small.mp3` | लहान | lahaan | small |
+| `happy.mp3` | आनंद | aanand | happy |
+| `sad.mp3` | दुःख | duhkha | sad |
+| `hot.mp3` | गरम | garam | hot |
+| `cold.mp3` | थंड | thand | cold |
+| `good.mp3` | चांगला | chaanglaa | good |
+| `bad.mp3` | वाईट | vaait | bad |
+| `fast.mp3` | वेगाने | vegaane | fast |
+| `slow.mp3` | हळू | halu | slow |
+| `happy_me.mp3` | मी आनंदी आहे. | mee aanandi aahe. | I am happy. |
+| `dog_fast.mp3` | माझा कुत्रा वेगाने पळतो. | maajhaa kutraa vegaane palto. | My dog is fast. |
+| `cold_today.mp3` | आज थंडी आहे. | aaj thandi aahe. | It is cold today. |
+| `today.mp3` | आज | aaj | today |
+| `tomorrow.mp3` | उद्या | udyaa | tomorrow |
+| `yesterday.mp3` | काल | kaal | yesterday |
+| `morning.mp3` | सकाळ | sakaal | morning |
+| `night.mp3` | रात्र | raatra | night |
+| `day.mp3` | दिवस | divas | day |
+| `week.mp3` | आठवडा | aathavdaa | week |
+| `sunday.mp3` | रविवार | ravivaar | Sunday |
+| `monday.mp3` | सोमवार | somvaar | Monday |
+| `saturday.mp3` | शनिवार | shanivaar | Saturday |
+| `today_monday.mp3` | आज सोमवार आहे. | aaj somvaar aahe. | Today is Monday. |
+| `see_tomorrow.mp3` | उद्या भेटू. | udyaa bhetoo. | See you tomorrow. |
+| `sleep_night.mp3` | मी रात्री झोपतो. | mee raatri jhopto. | I sleep at night. |
+| `L_905.mp3` | अ | a | letter अ |
+| `L_906.mp3` | आ | aa | letter आ |
+| `L_907.mp3` | इ | i | letter इ |
+| `L_908.mp3` | ई | ee | letter ई |
+| `L_909.mp3` | उ | u | letter उ |
+| `L_90a.mp3` | ऊ | oo | letter ऊ |
+| `L_90b.mp3` | ऋ | ru | letter ऋ |
+| `L_90f.mp3` | ए | e | letter ए |
+| `L_910.mp3` | ऐ | ai | letter ऐ |
+| `L_913.mp3` | ओ | o | letter ओ |
+| `L_914.mp3` | औ | au | letter औ |
+| `L_905-902.mp3` | अं | am | letter अं |
+| `L_905-903.mp3` | अः | aha | letter अः |
+| `L_915.mp3` | क | ka | letter क |
+| `L_916.mp3` | ख | kha | letter ख |
+| `L_917.mp3` | ग | ga | letter ग |
+| `L_918.mp3` | घ | gha | letter घ |
+| `L_919.mp3` | ङ | nga | letter ङ |
+| `L_91a.mp3` | च | cha | letter च |
+| `L_91b.mp3` | छ | chha | letter छ |
+| `L_91c.mp3` | ज | ja | letter ज |
+| `L_91d.mp3` | झ | jha | letter झ |
+| `L_91e.mp3` | ञ | nya | letter ञ |
+| `L_91f.mp3` | ट | ṭa | letter ट |
+| `L_920.mp3` | ठ | ṭha | letter ठ |
+| `L_921.mp3` | ड | ḍa | letter ड |
+| `L_922.mp3` | ढ | ḍha | letter ढ |
+| `L_923.mp3` | ण | ṇa | letter ण |
+| `L_924.mp3` | त | ta | letter त |
+| `L_925.mp3` | थ | tha | letter थ |
+| `L_926.mp3` | द | da | letter द |
+| `L_927.mp3` | ध | dha | letter ध |
+| `L_928.mp3` | न | na | letter न |
+| `L_92a.mp3` | प | pa | letter प |
+| `L_92b.mp3` | फ | pha | letter फ |
+| `L_92c.mp3` | ब | ba | letter ब |
+| `L_92d.mp3` | भ | bha | letter भ |
+| `L_92e.mp3` | म | ma | letter म |
+| `L_92f.mp3` | य | ya | letter य |
+| `L_930.mp3` | र | ra | letter र |
+| `L_932.mp3` | ल | la | letter ल |
+| `L_935.mp3` | व | va | letter व |
+| `L_936.mp3` | श | sha | letter श |
+| `L_937.mp3` | ष | ṣha | letter ष |
+| `L_938.mp3` | स | sa | letter स |
+| `L_939.mp3` | ह | ha | letter ह |
+| `L_933.mp3` | ळ | ḷa | letter ळ |
+| `L_915-94d-937.mp3` | क्ष | ksha | letter क्ष |
+| `L_91c-94d-91e.mp3` | ज्ञ | dnya | letter ज्ञ |

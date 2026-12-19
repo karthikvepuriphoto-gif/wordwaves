@@ -5,7 +5,7 @@ import { LANG_BY_CODE } from '../data/languages.js';
 import { buildCourse } from '../js/engine.js';
 import { letterKey } from '../js/audio.js';
 
-const CODES = ['te', 'ta', 'ml', 'kn'];
+const CODES = ['te', 'ta', 'ml', 'kn', 'mr'];
 const root = new URL('../', import.meta.url);
 mkdirSync(new URL('scripts/audio-lists/', root), { recursive: true });
 
@@ -25,7 +25,7 @@ function clipsFor(code) {
 let md = `# Voice clips
 
 WordWaves plays a recorded MP3 for each word, phrase and letter of a language when the files are in \`audio/<code>/\`.
-iPads and iPhones have no system voice for Telugu, Tamil, Malayalam or Kannada, so these clips are how those languages talk.
+iPads and iPhones have no system voice for Telugu, Tamil, Malayalam, Kannada or Marathi, so these clips are how those languages talk.
 A grown-up's own recording (Grown-ups → Voices → Record) still plays first.
 
 | Language | Folder | Clips needed | Clips when this list was made |

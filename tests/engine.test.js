@@ -9,7 +9,7 @@ import { clipUrl, letterKey } from '../js/audio.js';
 const fresh = () => E.newState(Date.UTC(2026, 11, 1, 12));
 
 test('every language translates every word and phrase', () => {
-  assert.equal(LANGS.length, 13);
+  assert.equal(LANGS.length, 14);
   for (const L of LANGS) {
     for (const w of Object.values(ALL_WORDS)) assert.ok(L.words[w.id], `${L.code} is missing word ${w.id}`);
     for (const s of Object.values(ALL_SENTENCES)) assert.ok(L.sentences[s.id], `${L.code} is missing phrase ${s.id}`);
@@ -123,7 +123,7 @@ test('practice and mistakes', () => {
 });
 
 test('letters lessons for Telugu, Hindi, Japanese and Korean', () => {
-  for (const code of ['te', 'ta', 'ml', 'kn', 'hi', 'ja', 'ko']) {
+  for (const code of ['te', 'ta', 'ml', 'kn', 'mr', 'hi', 'ja', 'ko']) {
     const C = E.buildCourse(LANG_BY_CODE[code]);
     assert.ok(C.letters, code);
     C.letters.groups.forEach((g, i) => {
@@ -191,8 +191,8 @@ test('offline file list names only files that exist', () => {
   for (const f of list) if (f !== './') assert.ok(existsSync(new URL('../' + f, import.meta.url)), f);
 });
 
-test('Tamil, Malayalam and Kannada are written in their own scripts with English letters', () => {
-  const scripts = { ta: /[\u0B80-\u0BFF]/, ml: /[\u0D00-\u0D7F]/, kn: /[\u0C80-\u0CFF]/ };
+test('Tamil, Malayalam, Kannada and Marathi are written in their own scripts with English letters', () => {
+  const scripts = { ta: /[\u0B80-\u0BFF]/, ml: /[\u0D00-\u0D7F]/, kn: /[\u0C80-\u0CFF]/, mr: /[\u0900-\u097F]/ };
   for (const [code, re] of Object.entries(scripts)) {
     const C = E.buildCourse(LANG_BY_CODE[code]);
     for (const it of Object.values(C.items)) {

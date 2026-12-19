@@ -1,5 +1,5 @@
 // Made by scripts/make-sw.mjs. Keeps WordWaves working offline.
-const CACHE = 'wordwaves-ee968fbdf4';
+const CACHE = 'wordwaves-467d2bc293';
 const CORE = [
  "./",
  "css/app.css",
@@ -14,6 +14,7 @@ const CORE = [
  "data/lang/kn.js",
  "data/lang/ko.js",
  "data/lang/ml.js",
+ "data/lang/mr.js",
  "data/lang/pt.js",
  "data/lang/ta.js",
  "data/lang/te.js",

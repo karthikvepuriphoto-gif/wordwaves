@@ -282,7 +282,7 @@ function renderSheet() {
     const t = (key, label, desc) => `<label class="toggle"><span><b>${label}</b><small>${desc}</small></span><input type="checkbox" data-set="${key}" ${S.settings[key] ? 'checked' : ''}></label>`;
     inner = `<h2>⚙️ Settings</h2>
       ${t('sound', 'Sound effects', 'Dings and chimes')}
-      ${t('translit', 'Show English letters', 'Helps you read తెలుగు, தமிழ், മലയാളം, ಕನ್ನಡ, हिन्दी, 日本語, 中文 and 한국어')}
+      ${t('translit', 'Show English letters', 'Helps you read తెలుగు, தமிழ், മലയാളം, ಕನ್ನಡ, मराठी, हिन्दी, 日本語, 中文 and 한국어')}
       ${t('speak', 'Speaking exercises', 'Uses the microphone')}
       ${t('slowAudio', 'Slow voice', 'Words are said slowly')}
       <h3>Daily goal</h3><div class="seg">${[10, 20, 30, 50].map(g => `<button class="${S.goal === g ? 'on' : ''}" data-act="setGoal" data-arg="${g}">${g} XP</button>`).join('')}</div>
