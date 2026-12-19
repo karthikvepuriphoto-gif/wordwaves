@@ -10,7 +10,7 @@ import { load, save as saveState, exportBackup, importBackup, askPersist } from 
 import * as A from './audio.js';
 import { tiki } from './mascot.js';
 
-export const VERSION = '1.0.0';
+export const VERSION = '1.2.0';
 let S = load();
 const UI = { screen: 'main', tab: 'learn', sheet: null, lesson: null, results: null, ob: { step: 0, name: '', lang: null, goal: 20 }, parent: null, scrollToCurrent: true, toast: null };
 let app;
@@ -282,7 +282,7 @@ function renderSheet() {
     const t = (key, label, desc) => `<label class="toggle"><span><b>${label}</b><small>${desc}</small></span><input type="checkbox" data-set="${key}" ${S.settings[key] ? 'checked' : ''}></label>`;
     inner = `<h2>⚙️ Settings</h2>
       ${t('sound', 'Sound effects', 'Dings and chimes')}
-      ${t('translit', 'Show English letters', 'Helps you read తెలుగు, हिन्दी, 日本語, 中文 and 한국어')}
+      ${t('translit', 'Show English letters', 'Helps you read తెలుగు, தமிழ், മലയാളം, ಕನ್ನಡ, मराठी, हिन्दी, 日本語, 中文 and 한국어')}
       ${t('speak', 'Speaking exercises', 'Uses the microphone')}
       ${t('slowAudio', 'Slow voice', 'Words are said slowly')}
       <h3>Daily goal</h3><div class="seg">${[10, 20, 30, 50].map(g => `<button class="${S.goal === g ? 'on' : ''}" data-act="setGoal" data-arg="${g}">${g} XP</button>`).join('')}</div>
@@ -469,7 +469,8 @@ function doCheck(forceCorrect = null) {
   }
   save();
   render();
-  if (ex.item && (ex.type === 'build' || ex.type === 'type' || (ex.type === 'choice' && ex.kind !== 'toTarget'))) setTimeout(() => playItem(ex.item, false, L.code), 150);
+  // Play in this tap. A timer would start after iPad Safari has closed the sound gate.
+  if (ex.item && (ex.type === 'build' || ex.type === 'type' || (ex.type === 'choice' && ex.kind !== 'toTarget'))) playItem(ex.item, false, L.code);
 }
 
 function nextEx() {
@@ -533,10 +534,10 @@ function renderParent() {
     const src = A.voiceSource(l, voicePref(l.code));
     const vs = A.voicesFor(l);
     const desc = src === 'device' ? `Device voice: ${esc(vs[0]?.name || '')}${vs.length > 1 ? ` (+${vs.length - 1} more)` : ''}`
-      : src === 'robot' ? 'Built-in robot voice (clips made with eSpeak NG)' : 'No voice for this language on this device';
+      : src === 'robot' ? `Built-in ${esc(l.name)} voice clips` : 'No voice for this language on this device';
     const rec = P.recCounts?.[l.code] || 0;
     return `<div class="vrow"><span class="badge" style="--c:${l.color}">${l.badge}</span><div><b>${esc(l.name)}</b><small>${desc}${rec ? ` · ${rec} recorded by you` : ''}</small>
-      ${l.bundledAudio && vs.length ? `<div class="seg mini">${['auto', 'robot'].map(p => `<button class="${voicePref(l.code) === p ? 'on' : ''}" data-act="voicePref" data-arg="${l.code}:${p}">${p === 'auto' ? 'Device voice' : 'Robot voice'}</button>`).join('')}</div>` : ''}</div>
+      ${l.bundledAudio && vs.length ? `<div class="seg mini">${['auto', 'robot'].map(p => `<button class="${voicePref(l.code) === p ? 'on' : ''}" data-act="voicePref" data-arg="${l.code}:${p}">${p === 'auto' ? 'Device voice' : 'Voice clips'}</button>`).join('')}</div>` : ''}</div>
       <button class="btn small" data-act="recordLang" data-arg="${l.code}">🎙️ Record</button></div>`;
   }).join('');
   const t = (key, label, desc) => `<label class="toggle"><span><b>${label}</b><small>${desc}</small></span><input type="checkbox" data-set="${key}" ${S.settings[key] ? 'checked' : ''}></label>`;
@@ -546,13 +547,13 @@ function renderParent() {
       ${t('unlockAll', 'Open all lessons', 'Let your child jump to any lesson.')}
       ${t('speak', 'Speaking exercises', 'Uses the microphone and the browser\'s speech recognition.')}
     </section>
-    <section><h2>Voices</h2><p class="sub">Your own recordings are always used first. Recording the Telugu words yourself gives the best pronunciation.</p>${voiceRows}
+    <section><h2>Voices</h2><p class="sub">Your own recordings are always used first. A recording replaces the built-in voice for that word.</p>${voiceRows}
       <button class="btn small" data-act="testVoices">Check voices again</button></section>
     <section><h2>Backup</h2><p class="sub">Progress is saved in this browser on this device. Add WordWaves to the Home Screen so Safari keeps it. You can also save a backup file.</p>
       <div class="row"><button class="btn" data-act="exportData">⬇️ Save backup file</button>
       <label class="btn">⬆️ Load backup file<input type="file" accept="application/json,.json" id="importFile" hidden></label></div></section>
     <section><h2>Start over</h2><button class="btn danger" data-act="askReset">Erase all progress</button></section>
-    <section><h2>About</h2><p class="sub">WordWaves ${VERSION}. An original language game with Tiki the sea turtle. Lessons are written for beginners; they have not yet been checked by native speakers of every language, so tell us if something sounds wrong. The Telugu robot voice is made with eSpeak NG, which can sound mechanical.</p></section>
+    <section><h2>About</h2><p class="sub">WordWaves ${VERSION}. An original language game with Tiki the sea turtle. Lessons are written for beginners; they have not yet been checked by native speakers of every language, so tell us if something sounds wrong. Telugu, and any language with voice clips in the app, uses those clips, so it works on iPad and iPhone even without a system voice for it. Your own recordings are still used first.</p></section>
   </div>`;
 }
 function renderRecorder() {
@@ -615,7 +616,16 @@ const ACT = {
   parentClose() { UI.screen = 'main'; UI.parent = null; render(); },
   voicePref(arg) { const [code, p] = arg.split(':'); S.settings.voices = { ...S.settings.voices, [code]: p }; save(); render(); playIntroSound(code); },
   testVoices() { A.loadVoices().then(() => { render(); toast('Voices checked.'); }); },
-  recordLang(code) { UI.parent = { view: 'record', code, recKeys: [] }; render(); A.listRecordings(code).then(k => { UI.parent.recKeys = k; render(); }); },
+  recordLang(code) {
+    UI.parent = { view: 'record', code, recKeys: [] };
+    render();
+    A.listRecordings(code).then(async k => {
+      await Promise.all(k.map(key => A.getRecording(code, key)));
+      if (UI.parent?.code !== code) return;
+      UI.parent.recKeys = k;
+      render();
+    });
+  },
   recBack() { UI.parent = { view: 'home' }; render(); refreshRecCounts(); },
   async recStart(key) {
     try { await A.startRecording(); UI.parent.recording = key; render(); }
@@ -626,7 +636,7 @@ const ACT = {
     if (blob && blob.size > 500) { await A.saveRecording(UI.parent.code, key, blob); UI.parent.recKeys = await A.listRecordings(UI.parent.code); }
     render();
   },
-  async recPlay(key) { const u = await A.getRecording(UI.parent.code, key); if (u) new Audio(u).play(); },
+  recPlay(key) { A.say(lang(UI.parent.code), { key, text: '' }, { pref: voicePref(UI.parent.code) }); },
   async recDel(key) { await A.deleteRecording(UI.parent.code, key); UI.parent.recKeys = await A.listRecordings(UI.parent.code); render(); },
   exportData() {
     const blob = new Blob([exportBackup(S)], { type: 'application/json' });

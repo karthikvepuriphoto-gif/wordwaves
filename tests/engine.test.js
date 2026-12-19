@@ -3,13 +3,13 @@ import assert from 'node:assert/strict';
 import { LANGS, LANG_BY_CODE } from '../data/languages.js';
 import { ALL_WORDS, ALL_SENTENCES } from '../data/curriculum.js';
 import * as E from '../js/engine.js';
-import { existsSync, readFileSync } from 'fs';
-import { letterKey } from '../js/audio.js';
+import { existsSync, readFileSync, statSync } from 'fs';
+import { clipUrl, letterKey } from '../js/audio.js';
 
 const fresh = () => E.newState(Date.UTC(2026, 11, 1, 12));
 
 test('every language translates every word and phrase', () => {
-  assert.equal(LANGS.length, 10);
+  assert.equal(LANGS.length, 14);
   for (const L of LANGS) {
     for (const w of Object.values(ALL_WORDS)) assert.ok(L.words[w.id], `${L.code} is missing word ${w.id}`);
     for (const s of Object.values(ALL_SENTENCES)) assert.ok(L.sentences[s.id], `${L.code} is missing phrase ${s.id}`);
@@ -26,14 +26,31 @@ test('phrases with English letters line up word for word', () => {
   }
 });
 
-test('Telugu has native script, English letters and a robot voice clip for every word, phrase and letter', () => {
-  const C = E.buildCourse(LANG_BY_CODE.te);
-  for (const it of Object.values(C.items)) {
-    assert.match(it.text, /[\u0C00-\u0C7F]/, `${it.id} not in Telugu script`);
-    assert.ok(it.tr, `${it.id} has no English letters`);
-    assert.ok(existsSync(new URL(`../audio/te/${it.id}.mp3`, import.meta.url)), `no clip for ${it.id}`);
+test('Telugu, Tamil, Malayalam, Kannada and Marathi have a playable voice clip for every word, phrase and letter', () => {
+  const scripts = { te: /[\u0C00-\u0C7F]/, ta: /[\u0B80-\u0BFF]/, ml: /[\u0D00-\u0D7F]/, kn: /[\u0C80-\u0CFF]/, mr: /[\u0900-\u097F]/ };
+  for (const [code, re] of Object.entries(scripts)) {
+    const C = E.buildCourse(LANG_BY_CODE[code]);
+    const keys = [];
+    for (const it of Object.values(C.items)) {
+      assert.match(it.text, re, `${code}:${it.id} not in its own script`);
+      assert.ok(it.tr, `${code}:${it.id} has no English letters`);
+      keys.push(it.id);
+    }
+    for (const l of C.letters.groups.flatMap(g => g.letters)) keys.push(letterKey(l[0]));
+    for (const key of keys) {
+      const file = new URL(`../audio/${code}/${key}.mp3`, import.meta.url);
+      assert.ok(existsSync(file), `no clip for ${code} ${key}`);
+      const buf = readFileSync(file);
+      assert.ok(buf.length > 1500, `${code} ${key} clip is empty or too small (${buf.length})`);
+      const id3 = buf[0] === 0x49 && buf[1] === 0x44 && buf[2] === 0x33;
+      const frame = buf[0] === 0xff && (buf[1] & 0xe0) === 0xe0;
+      assert.ok(id3 || frame, `${code} ${key} is not an MP3`);
+      const url = new URL(clipUrl(code, key));
+      assert.ok(url.pathname.endsWith(`/audio/${code}/${key}.mp3`), url.pathname);
+      assert.notEqual(url.pathname, `/audio/${code}/${key}.mp3`, 'clip path must keep the /wordwaves/ subpath');
+    }
+    assert.equal(statSync(new URL(`../audio/${code}`, import.meta.url)).isDirectory(), true);
   }
-  for (const l of C.letters.groups.flatMap(g => g.letters)) assert.ok(existsSync(new URL(`../audio/te/${letterKey(l[0])}.mp3`, import.meta.url)), `no clip for letter ${l[0]}`);
 });
 
 test('every lesson in every language can be answered correctly', () => {
@@ -109,7 +126,7 @@ test('practice and mistakes', () => {
 });
 
 test('letters lessons for Telugu, Hindi, Japanese and Korean', () => {
-  for (const code of ['te', 'hi', 'ja', 'ko']) {
+  for (const code of ['te', 'ta', 'ml', 'kn', 'mr', 'hi', 'ja', 'ko']) {
     const C = E.buildCourse(LANG_BY_CODE[code]);
     assert.ok(C.letters, code);
     C.letters.groups.forEach((g, i) => {
@@ -175,4 +192,31 @@ test('offline file list names only files that exist', () => {
   const sw = readFileSync(new URL('../sw.js', import.meta.url), 'utf8');
   const list = JSON.parse(sw.match(/const CORE = (\[[\s\S]*?\]);/)[1]);
   for (const f of list) if (f !== './') assert.ok(existsSync(new URL('../' + f, import.meta.url)), f);
+});
+
+test('Tamil, Malayalam, Kannada and Marathi are written in their own scripts with English letters', () => {
+  const scripts = { ta: /[\u0B80-\u0BFF]/, ml: /[\u0D00-\u0D7F]/, kn: /[\u0C80-\u0CFF]/, mr: /[\u0900-\u097F]/ };
+  for (const [code, re] of Object.entries(scripts)) {
+    const C = E.buildCourse(LANG_BY_CODE[code]);
+    for (const it of Object.values(C.items)) {
+      assert.match(it.text, re, `${code}:${it.id} is not in its own script`);
+      assert.ok(it.tr && /^[\x20-\x7E\u0100-\u024F\u1E00-\u1EFF]+$/.test(it.tr), `${code}:${it.id} English letters "${it.tr}"`);
+    }
+    for (const l of C.letters.groups.flatMap(g => g.letters)) assert.match(l[0], re, `${code} letter ${l[0]}`);
+  }
+});
+
+test('voice clip list matches the files in audio/, and every clip file has a matching word', async () => {
+  const { CLIPS } = await import('../data/clips.js');
+  const { readdirSync } = await import('fs');
+  const dirs = readdirSync(new URL('../audio/', import.meta.url), { withFileTypes: true }).filter(d => d.isDirectory()).map(d => d.name);
+  for (const code of dirs) {
+    const files = readdirSync(new URL(`../audio/${code}/`, import.meta.url)).filter(f => f.endsWith('.mp3'));
+    assert.equal(CLIPS[code] || 0, files.length, `data/clips.js is out of date for ${code}: run node scripts/make-sw.mjs`);
+    const L = LANG_BY_CODE[code]; assert.ok(L, `audio/${code} is not a language`);
+    const C = E.buildCourse(L);
+    const keys = new Set([...Object.keys(C.items), ...(C.letters ? C.letters.groups.flatMap(g => g.letters).map(l => letterKey(l[0])) : [])]);
+    for (const f of files) assert.ok(keys.has(f.replace(/\.mp3$/, '')), `audio/${code}/${f} does not match any word, phrase or letter`);
+    assert.equal(L.bundledAudio, files.length > 0);
+  }
 });

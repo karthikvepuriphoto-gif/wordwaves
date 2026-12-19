@@ -16,7 +16,15 @@ async function boot({ width, height, touch }) {
   w.HTMLElement.prototype.scrollIntoView = function () {};
   w.HTMLElement.prototype.scrollTo = function () {};
   const played = [];
-  w.Audio = class { constructor(u) { this.src = u; played.push(u); } play() { return Promise.resolve(); } pause() {} };
+  w.Audio = class {
+    constructor(u) { this._src = ''; if (u) { this._src = u; played.push(u); } }
+    set src(v) { this._src = v || ''; if (v) played.push(v); }
+    get src() { return this._src; }
+    play() { return Promise.resolve(); }
+    pause() {}
+    load() {}
+    setAttribute() {}
+  };
   for (const k of ['window', 'document', 'localStorage', 'navigator', 'HTMLElement', 'Node', 'Blob', 'URL', 'Audio']) {
     Object.defineProperty(globalThis, k, { value: k === 'window' ? w : w[k], configurable: true, writable: true });
   }
@@ -76,7 +84,7 @@ for (const [name, size] of [['iPad', { width: 820, height: 1180, touch: true }],
     d.getElementById('obName').value = 'Arjun';
     d.getElementById('obName').dispatchEvent(new d.defaultView.Event('input', { bubbles: true }));
     click(d, '[data-act="obName"]');
-    assert.equal(d.querySelectorAll('.lang-card').length, 10);
+    assert.equal(d.querySelectorAll('.lang-card').length, 14);
     click(d, '[data-act="obLang"][data-arg="te"]');
     click(d, '[data-act="obNext"]');
     click(d, '[data-act="obGoal"][data-arg="10"]');
@@ -98,7 +106,7 @@ for (const [name, size] of [['iPad', { width: 820, height: 1180, touch: true }],
     assert.ok(Object.keys(S.courses.te.words).length >= 3, JSON.stringify(S.courses));
     const saved = JSON.parse(d.defaultView.localStorage.getItem('wordwaves.v1'));
     assert.equal(saved.xp, S.xp);
-    assert.ok(env.played.some(u => u.includes('audio/te/')), 'Telugu robot voice clips were played');
+    assert.ok(env.played.some(u => typeof u === 'string' && u.includes('audio/te/') && u.endsWith('.mp3')), 'Telugu voice clips were played');
     // a wrong answer costs a heart and comes back later in the lesson
     click(d, d.querySelector('.node.current')); click(d, '[data-act="startNode"]');
     const L = main._test.UI.lesson;
@@ -119,7 +127,7 @@ for (const [name, size] of [['iPad', { width: 820, height: 1180, touch: true }],
     const env = await boot(size); const { d, main } = env;
     main._test.S.onboarded = true; main._test.S.current = 'es'; main._test.render();
     for (const t of ['practice', 'words', 'shop', 'me', 'learn']) { click(d, `[data-act="tab"][data-arg="${t}"]`); assert.ok(d.querySelector(`.tab-${t}`)); }
-    click(d, '[data-act="courses"]'); assert.equal(d.querySelectorAll('.lang-row').length, 10);
+    click(d, '[data-act="courses"]'); assert.equal(d.querySelectorAll('.lang-row').length, 14);
     click(d, '[data-act="switch"][data-arg="fr"]'); assert.equal(main._test.S.current, 'fr');
     // a typing exercise with accent buttons
     const E = await import('../js/engine.js'); const { LANG_BY_CODE } = await import('../data/languages.js');
@@ -143,7 +151,13 @@ for (const [name, size] of [['iPad', { width: 820, height: 1180, touch: true }],
     click(d, '[data-act="tab"][data-arg="me"]'); click(d, '[data-act="parentGate"]');
     const { a, b } = main._test.UI.sheet; d.getElementById('gateIn').value = String(a * b);
     click(d, '[data-act="gateCheck"]'); assert.equal(main._test.UI.screen, 'parent');
-    assert.ok(d.body.textContent.includes('Built-in robot voice'), 'Telugu shows its robot voice when the device has none');
+    assert.ok(d.body.textContent.includes('Built-in Telugu voice'), 'Telugu shows its built-in voice when the device has none');
+    assert.ok(d.body.textContent.includes('Built-in Tamil voice'), 'Tamil shows its built-in voice when the device has none');
+    assert.ok(d.body.textContent.includes('Built-in Malayalam voice'), 'Malayalam shows its built-in voice when the device has none');
+    assert.ok(d.body.textContent.includes('Built-in Kannada voice'), 'Kannada shows its built-in voice when the device has none');
+    assert.ok(d.body.textContent.includes('Built-in Marathi voice'), 'Marathi shows its built-in voice when the device has none');
+    assert.ok(d.body.textContent.includes('Your own recordings are always used first'));
+    assert.ok(d.querySelector('[data-act="recordLang"]'), 'grown-ups can still record a voice');
     const hearts = d.querySelector('[data-set="hearts"]'); hearts.checked = false;
     hearts.dispatchEvent(new d.defaultView.Event('change', { bubbles: true }));
     assert.equal(main._test.S.settings.hearts, false);
@@ -160,6 +174,19 @@ for (const [name, size] of [['iPad', { width: 820, height: 1180, touch: true }],
     while (main._test.UI.screen === 'lesson' && guard++ < 80) answerCurrent(env);
     assert.equal(main._test.UI.screen, 'result');
     assert.equal(main._test.S.stats.letters, 1);
+  });
+
+  test(`${name}: Tamil, Malayalam, Kannada and Marathi play bundled voice clips`, async () => {
+    const env = await boot(size); const { d, main } = env;
+    main._test.S.onboarded = true;
+    for (const code of ['ta', 'ml', 'kn', 'mr']) {
+      main._test.S.current = code; main._test.render();
+      click(d, '[data-act="tab"][data-arg="words"]');
+      click(d, '[data-act="sayItem"][data-arg="hello"]');
+      click(d, '[data-act="sayLetter"][data-arg="' + d.querySelector('.letter b').textContent + '"]');
+      assert.ok(env.played.some(u => typeof u === 'string' && u.includes(`audio/${code}/hello.mp3`)), `${code} hello clip was played`);
+      assert.ok(env.played.some(u => typeof u === 'string' && u.includes(`audio/${code}/L_`) && u.endsWith('.mp3')), `${code} letter clip was played`);
+    }
   });
 }
 

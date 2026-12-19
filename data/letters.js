@@ -15,6 +15,56 @@ export const LETTERS = {
       { name: 'య to హ', letters: [['య', 'ya'], ['ర', 'ra'], ['ల', 'la'], ['వ', 'va'], ['శ', 'sha'], ['ష', 'ṣha'], ['స', 'sa'], ['హ', 'ha'], ['ళ', 'ḷa'], ['క్ష', 'ksha'], ['ఱ', 'ṟa']] },
     ],
   },
+  ta: {
+    title: 'Tamil letters', tip: 'Tamil has 12 vowels and 18 main consonants. ழ (zha) is a special Tamil sound: curl your tongue far back and say a soft "l".',
+    groups: [
+      { name: 'Vowels 1', letters: [['அ', 'a'], ['ஆ', 'aa'], ['இ', 'i'], ['ஈ', 'ee'], ['உ', 'u'], ['ஊ', 'oo']] },
+      { name: 'Vowels 2', letters: [['எ', 'e'], ['ஏ', 'ē'], ['ஐ', 'ai'], ['ஒ', 'o'], ['ஓ', 'ō'], ['ஔ', 'au'], ['ஃ', 'akh']] },
+      { name: 'Hard consonants', letters: [['க', 'ka'], ['ச', 'cha / sa'], ['ட', 'ṭa'], ['த', 'tha'], ['ப', 'pa'], ['ற', 'ṟa']] },
+      { name: 'Soft consonants', letters: [['ங', 'nga'], ['ஞ', 'nya'], ['ண', 'ṇa'], ['ந', 'na'], ['ம', 'ma'], ['ன', 'ṉa']] },
+      { name: 'Middle consonants', letters: [['ய', 'ya'], ['ர', 'ra'], ['ல', 'la'], ['வ', 'va'], ['ழ', 'zha'], ['ள', 'ḷa']] },
+      { name: 'Extra letters', letters: [['ஜ', 'ja'], ['ஷ', 'sha'], ['ஸ', 'sa'], ['ஹ', 'ha'], ['க்ஷ', 'ksha']] },
+    ],
+  },
+  ml: {
+    title: 'Malayalam letters', tip: 'ṭa, ḍa, ṇa, ḷa with a dot: curl your tongue back. ഴ (zha) is a special sound: curl your tongue far back and say a soft "l".',
+    groups: [
+      { name: 'Vowels 1', letters: [['അ', 'a'], ['ആ', 'aa'], ['ഇ', 'i'], ['ഈ', 'ee'], ['ഉ', 'u'], ['ഊ', 'oo']] },
+      { name: 'Vowels 2', letters: [['ഋ', 'ru'], ['എ', 'e'], ['ഏ', 'ē'], ['ഐ', 'ai'], ['ഒ', 'o'], ['ഓ', 'ō'], ['ഔ', 'au'], ['അം', 'am']] },
+      { name: 'ക to ങ', letters: [['ക', 'ka'], ['ഖ', 'kha'], ['ഗ', 'ga'], ['ഘ', 'gha'], ['ങ', 'nga']] },
+      { name: 'ച to ഞ', letters: [['ച', 'cha'], ['ഛ', 'chha'], ['ജ', 'ja'], ['ഝ', 'jha'], ['ഞ', 'nya']] },
+      { name: 'ട to ണ', letters: [['ട', 'ṭa'], ['ഠ', 'ṭha'], ['ഡ', 'ḍa'], ['ഢ', 'ḍha'], ['ണ', 'ṇa']] },
+      { name: 'ത to ന', letters: [['ത', 'tha'], ['ഥ', 'thha'], ['ദ', 'da'], ['ധ', 'dha'], ['ന', 'na']] },
+      { name: 'പ to മ', letters: [['പ', 'pa'], ['ഫ', 'pha'], ['ബ', 'ba'], ['ഭ', 'bha'], ['മ', 'ma']] },
+      { name: 'യ to റ', letters: [['യ', 'ya'], ['ര', 'ra'], ['ല', 'la'], ['വ', 'va'], ['ശ', 'sha'], ['ഷ', 'ṣha'], ['സ', 'sa'], ['ഹ', 'ha'], ['ള', 'ḷa'], ['ഴ', 'zha'], ['റ', 'ṟa']] },
+    ],
+  },
+  kn: {
+    title: 'Kannada letters', tip: 'ṭa, ḍa, ṇa, ḷa with a dot: curl your tongue back. ta, da without a dot: tongue touches your teeth.',
+    groups: [
+      { name: 'Vowels 1', letters: [['ಅ', 'a'], ['ಆ', 'aa'], ['ಇ', 'i'], ['ಈ', 'ee'], ['ಉ', 'u'], ['ಊ', 'oo']] },
+      { name: 'Vowels 2', letters: [['ಋ', 'ru'], ['ಎ', 'e'], ['ಏ', 'ē'], ['ಐ', 'ai'], ['ಒ', 'o'], ['ಓ', 'ō'], ['ಔ', 'au'], ['ಅಂ', 'am'], ['ಅಃ', 'aha']] },
+      { name: 'ಕ to ಙ', letters: [['ಕ', 'ka'], ['ಖ', 'kha'], ['ಗ', 'ga'], ['ಘ', 'gha'], ['ಙ', 'nga']] },
+      { name: 'ಚ to ಞ', letters: [['ಚ', 'cha'], ['ಛ', 'chha'], ['ಜ', 'ja'], ['ಝ', 'jha'], ['ಞ', 'nya']] },
+      { name: 'ಟ to ಣ', letters: [['ಟ', 'ṭa'], ['ಠ', 'ṭha'], ['ಡ', 'ḍa'], ['ಢ', 'ḍha'], ['ಣ', 'ṇa']] },
+      { name: 'ತ to ನ', letters: [['ತ', 'ta'], ['ಥ', 'tha'], ['ದ', 'da'], ['ಧ', 'dha'], ['ನ', 'na']] },
+      { name: 'ಪ to ಮ', letters: [['ಪ', 'pa'], ['ಫ', 'pha'], ['ಬ', 'ba'], ['ಭ', 'bha'], ['ಮ', 'ma']] },
+      { name: 'ಯ to ಳ', letters: [['ಯ', 'ya'], ['ರ', 'ra'], ['ಲ', 'la'], ['ವ', 'va'], ['ಶ', 'sha'], ['ಷ', 'ṣha'], ['ಸ', 'sa'], ['ಹ', 'ha'], ['ಳ', 'ḷa'], ['ಕ್ಷ', 'ksha']] },
+    ],
+  },
+  mr: {
+    title: 'Marathi letters (Devanagari)', tip: 'Marathi uses the same letters as Hindi, plus ळ (ḷa). ṭa, ḍa, ṇa with a dot: curl your tongue back.',
+    groups: [
+      { name: 'Vowels 1', letters: [['अ', 'a'], ['आ', 'aa'], ['इ', 'i'], ['ई', 'ee'], ['उ', 'u'], ['ऊ', 'oo']] },
+      { name: 'Vowels 2', letters: [['ऋ', 'ru'], ['ए', 'e'], ['ऐ', 'ai'], ['ओ', 'o'], ['औ', 'au'], ['अं', 'am'], ['अः', 'aha']] },
+      { name: 'क to ङ', letters: [['क', 'ka'], ['ख', 'kha'], ['ग', 'ga'], ['घ', 'gha'], ['ङ', 'nga']] },
+      { name: 'च to ञ', letters: [['च', 'cha'], ['छ', 'chha'], ['ज', 'ja'], ['झ', 'jha'], ['ञ', 'nya']] },
+      { name: 'ट to ण', letters: [['ट', 'ṭa'], ['ठ', 'ṭha'], ['ड', 'ḍa'], ['ढ', 'ḍha'], ['ण', 'ṇa']] },
+      { name: 'त to न', letters: [['त', 'ta'], ['थ', 'tha'], ['द', 'da'], ['ध', 'dha'], ['न', 'na']] },
+      { name: 'प to म', letters: [['प', 'pa'], ['फ', 'pha'], ['ब', 'ba'], ['भ', 'bha'], ['म', 'ma']] },
+      { name: 'य to ज्ञ', letters: [['य', 'ya'], ['र', 'ra'], ['ल', 'la'], ['व', 'va'], ['श', 'sha'], ['ष', 'ṣha'], ['स', 'sa'], ['ह', 'ha'], ['ळ', 'ḷa'], ['क्ष', 'ksha'], ['ज्ञ', 'dnya']] },
+    ],
+  },
   hi: {
     title: 'Hindi letters (Devanagari)', tip: 'ṭa, ḍa, ṇa with a dot: curl your tongue back. ta, da without a dot: tongue touches your teeth.',
     groups: [

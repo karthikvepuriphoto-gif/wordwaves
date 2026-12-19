@@ -1,0 +1,193 @@
+file	say	transliteration	english	kind
+audio/ta/hello.mp3	வணக்கம்	vanakkam	hello	word
+audio/ta/goodbye.mp3	போய் வருகிறேன்	poi varugiren	goodbye	word
+audio/ta/thanks.mp3	நன்றி	nandri	thank you	word
+audio/ta/please.mp3	தயவுசெய்து	thayavuseithu	please	word
+audio/ta/yes.mp3	ஆம்	aam	yes	word
+audio/ta/no.mp3	இல்லை	illai	no	word
+audio/ta/sorry.mp3	மன்னிக்கவும்	mannikkavum	sorry	word
+audio/ta/friend.mp3	நண்பன்	nanban	friend	word
+audio/ta/good_morning.mp3	காலை வணக்கம்	kaalai vanakkam	good morning	word
+audio/ta/good_night.mp3	இனிய இரவு	iniya iravu	good night	word
+audio/ta/how_are_you.mp3	நீங்கள் எப்படி இருக்கிறீர்கள்?	neengal eppadi irukkireergal?	How are you?	phrase
+audio/ta/i_am_fine.mp3	நான் நன்றாக இருக்கிறேன்.	naan nandraaga irukkiren.	I am fine.	phrase
+audio/ta/whats_your_name.mp3	உங்கள் பெயர் என்ன?	ungal peyar enna?	What is your name?	phrase
+audio/ta/my_name.mp3	என் பெயர் லியோ.	en peyar Leo.	My name is Leo.	phrase
+audio/ta/mother.mp3	அம்மா	ammaa	mother	word
+audio/ta/father.mp3	அப்பா	appaa	father	word
+audio/ta/brother.mp3	அண்ணன்	annan	brother	word
+audio/ta/sister.mp3	அக்கா	akkaa	sister	word
+audio/ta/grandmother.mp3	பாட்டி	paatti	grandmother	word
+audio/ta/grandfather.mp3	தாத்தா	thaathaa	grandfather	word
+audio/ta/baby.mp3	பாப்பா	paappaa	baby	word
+audio/ta/family.mp3	குடும்பம்	kudumbam	family	word
+audio/ta/this_is_mother.mp3	இவர் என் அம்மா.	ivar en ammaa.	This is my mother.	phrase
+audio/ta/love_family.mp3	நான் என் குடும்பத்தை நேசிக்கிறேன்.	naan en kudumbaththai nesikkiren.	I love my family.	phrase
+audio/ta/have_brother.mp3	எனக்கு ஒரு அண்ணன் இருக்கிறான்.	enakku oru annan irukkiraan.	I have a brother.	phrase
+audio/ta/one.mp3	ஒன்று	ondru	one	word
+audio/ta/two.mp3	இரண்டு	irandu	two	word
+audio/ta/three.mp3	மூன்று	moondru	three	word
+audio/ta/four.mp3	நான்கு	naangu	four	word
+audio/ta/five.mp3	ஐந்து	aindhu	five	word
+audio/ta/six.mp3	ஆறு	aaru	six	word
+audio/ta/seven.mp3	ஏழு	ezhu	seven	word
+audio/ta/eight.mp3	எட்டு	ettu	eight	word
+audio/ta/nine.mp3	ஒன்பது	onbadhu	nine	word
+audio/ta/ten.mp3	பத்து	paththu	ten	word
+audio/ta/age.mp3	எனக்கு ஒன்பது வயது.	enakku onbadhu vayadhu.	I am nine years old.	phrase
+audio/ta/three_friends.mp3	எனக்கு மூன்று நண்பர்கள் இருக்கிறார்கள்.	enakku moondru nanbargal irukkiraargal.	I have three friends.	phrase
+audio/ta/red.mp3	சிவப்பு	sivappu	red	word
+audio/ta/blue.mp3	நீலம்	neelam	blue	word
+audio/ta/green.mp3	பச்சை	pachchai	green	word
+audio/ta/yellow.mp3	மஞ்சள்	manjal	yellow	word
+audio/ta/black.mp3	கருப்பு	karuppu	black	word
+audio/ta/white.mp3	வெள்ளை	vellai	white	word
+audio/ta/orange.mp3	ஆரஞ்சு	aaranju	orange	word
+audio/ta/pink.mp3	இளஞ்சிவப்பு	ilanjivappu	pink	word
+audio/ta/purple.mp3	ஊதா	oodhaa	purple	word
+audio/ta/brown.mp3	பழுப்பு	pazhuppu	brown	word
+audio/ta/sky_blue.mp3	வானம் நீலமாக இருக்கிறது.	vaanam neelamaaga irukkiradhu.	The sky is blue.	phrase
+audio/ta/like_green.mp3	எனக்கு பச்சை நிறம் பிடிக்கும்.	enakku pachchai niram pidikkum.	I like green.	phrase
+audio/ta/apple_red.mp3	ஆப்பிள் சிவப்பாக இருக்கிறது.	aappil sivappaaga irukkiradhu.	The apple is red.	phrase
+audio/ta/dog.mp3	நாய்	naai	dog	word
+audio/ta/cat.mp3	பூனை	poonai	cat	word
+audio/ta/dolphin.mp3	டால்பின்	daalpin	dolphin	word
+audio/ta/fish.mp3	மீன்	meen	fish	word
+audio/ta/bird.mp3	பறவை	paravai	bird	word
+audio/ta/elephant.mp3	யானை	yaanai	elephant	word
+audio/ta/lion.mp3	சிங்கம்	singam	lion	word
+audio/ta/monkey.mp3	குரங்கு	kurangu	monkey	word
+audio/ta/cow.mp3	பசு	pasu	cow	word
+audio/ta/turtle.mp3	ஆமை	aamai	turtle	word
+audio/ta/like_dolphins.mp3	எனக்கு டால்பின்கள் பிடிக்கும்.	enakku daalpingal pidikkum.	I like dolphins.	phrase
+audio/ta/cat_milk.mp3	பூனை பால் குடிக்கிறது.	poonai paal kudikkiradhu.	The cat drinks milk.	phrase
+audio/ta/dog_runs.mp3	நாய் ஓடுகிறது.	naai odugiradhu.	The dog runs.	phrase
+audio/ta/water.mp3	தண்ணீர்	thanneer	water	word
+audio/ta/milk.mp3	பால்	paal	milk	word
+audio/ta/rice.mp3	சோறு	soru	rice	word
+audio/ta/bread.mp3	ரொட்டி	rotti	bread	word
+audio/ta/apple.mp3	ஆப்பிள்	aappil	apple	word
+audio/ta/banana.mp3	வாழைப்பழம்	vaazhaippazham	banana	word
+audio/ta/mango.mp3	மாம்பழம்	maambazham	mango	word
+audio/ta/egg.mp3	முட்டை	muttai	egg	word
+audio/ta/juice.mp3	பழச்சாறு	pazhachchaaru	juice	word
+audio/ta/ice_cream.mp3	ஐஸ்கிரீம்	aiskreem	ice cream	word
+audio/ta/eat_rice.mp3	நான் சோறு சாப்பிடுகிறேன்.	naan soru saappidugiren.	I eat rice.	phrase
+audio/ta/drink_water.mp3	நான் தண்ணீர் குடிக்கிறேன்.	naan thanneer kudikkiren.	I drink water.	phrase
+audio/ta/hungry.mp3	எனக்கு பசிக்கிறது.	enakku pasikkiradhu.	I am hungry.	phrase
+audio/ta/want_icecream.mp3	எனக்கு ஐஸ்கிரீம் வேண்டும்.	enakku aiskreem vendum.	I want ice cream.	phrase
+audio/ta/head.mp3	தலை	thalai	head	word
+audio/ta/eye.mp3	கண்	kan	eye	word
+audio/ta/ear.mp3	காது	kaadhu	ear	word
+audio/ta/nose.mp3	மூக்கு	mookku	nose	word
+audio/ta/mouth.mp3	வாய்	vaai	mouth	word
+audio/ta/hand.mp3	கை	kai	hand	word
+audio/ta/foot.mp3	கால்	kaal	foot	word
+audio/ta/hair.mp3	முடி	mudi	hair	word
+audio/ta/tooth.mp3	பல்	pal	tooth	word
+audio/ta/face.mp3	முகம்	mugam	face	word
+audio/ta/two_eyes.mp3	எனக்கு இரண்டு கண்கள் உள்ளன.	enakku irandu kangal ullana.	I have two eyes.	phrase
+audio/ta/wash_hands.mp3	கைகளைக் கழுவு.	kaigalaik kazhuvu.	Wash your hands.	phrase
+audio/ta/hair_black.mp3	என் முடி கருப்பாக இருக்கிறது.	en mudi karuppaaga irukkiradhu.	My hair is black.	phrase
+audio/ta/house.mp3	வீடு	veedu	house	word
+audio/ta/school.mp3	பள்ளி	palli	school	word
+audio/ta/book.mp3	புத்தகம்	puththagam	book	word
+audio/ta/pen.mp3	பேனா	penaa	pen	word
+audio/ta/teacher.mp3	ஆசிரியர்	aasiriyar	teacher	word
+audio/ta/chair.mp3	நாற்காலி	naarkaali	chair	word
+audio/ta/door.mp3	கதவு	kadhavu	door	word
+audio/ta/ball.mp3	பந்து	pandhu	ball	word
+audio/ta/bag.mp3	பை	pai	bag	word
+audio/ta/computer.mp3	கணினி	kanini	computer	word
+audio/ta/go_school.mp3	நான் பள்ளிக்குப் போகிறேன்.	naan pallikkup pogiren.	I go to school.	phrase
+audio/ta/my_book.mp3	இது என் புத்தகம்.	idhu en puththagam.	This is my book.	phrase
+audio/ta/where_bag.mp3	என் பை எங்கே?	en pai enge?	Where is my bag?	phrase
+audio/ta/eat.mp3	சாப்பிடுவது	saappiduvadhu	to eat	word
+audio/ta/drink.mp3	குடிப்பது	kudippadhu	to drink	word
+audio/ta/go.mp3	போவது	povadhu	to go	word
+audio/ta/come.mp3	வருவது	varuvadhu	to come	word
+audio/ta/play.mp3	விளையாடுவது	vilaiyaaduvadhu	to play	word
+audio/ta/read.mp3	படிப்பது	padippadhu	to read	word
+audio/ta/write.mp3	எழுதுவது	ezhudhuvadhu	to write	word
+audio/ta/sleep.mp3	தூங்குவது	thoonguvadhu	to sleep	word
+audio/ta/run.mp3	ஓடுவது	oduvadhu	to run	word
+audio/ta/swim.mp3	நீந்துவது	neendhuvadhu	to swim	word
+audio/ta/play_friend.mp3	நான் என் நண்பனுடன் விளையாடுகிறேன்.	naan en nanbanudan vilaiyaadugiren.	I play with my friend.	phrase
+audio/ta/come_here.mp3	இங்கே வா!	inge vaa!	Come here!	phrase
+audio/ta/lets_go.mp3	வா போகலாம்!	vaa pogalaam!	Let's go!	phrase
+audio/ta/like_swim.mp3	எனக்கு நீந்துவது பிடிக்கும்.	enakku neendhuvadhu pidikkum.	I like to swim.	phrase
+audio/ta/sun.mp3	சூரியன்	sooriyan	sun	word
+audio/ta/moon.mp3	நிலா	nilaa	moon	word
+audio/ta/star.mp3	நட்சத்திரம்	natchaththiram	star	word
+audio/ta/rain.mp3	மழை	mazhai	rain	word
+audio/ta/tree.mp3	மரம்	maram	tree	word
+audio/ta/flower.mp3	பூ	poo	flower	word
+audio/ta/sea.mp3	கடல்	kadal	sea	word
+audio/ta/mountain.mp3	மலை	malai	mountain	word
+audio/ta/cloud.mp3	மேகம்	megam	cloud	word
+audio/ta/snow.mp3	பனி	pani	snow	word
+audio/ta/raining.mp3	மழை பெய்கிறது.	mazhai peygiradhu.	It is raining.	phrase
+audio/ta/sun_hot.mp3	வெயில் சூடாக இருக்கிறது.	veyil soodaaga irukkiradhu.	The sun is hot.	phrase
+audio/ta/see_moon.mp3	நான் நிலாவைப் பார்க்கிறேன்.	naan nilaavaip paarkkiren.	I see the moon.	phrase
+audio/ta/big.mp3	பெரிய	periya	big	word
+audio/ta/small.mp3	சிறிய	siriya	small	word
+audio/ta/happy.mp3	மகிழ்ச்சி	magizhchchi	happy	word
+audio/ta/sad.mp3	சோகம்	sogam	sad	word
+audio/ta/hot.mp3	சூடு	soodu	hot	word
+audio/ta/cold.mp3	குளிர்	kulir	cold	word
+audio/ta/good.mp3	நல்ல	nalla	good	word
+audio/ta/bad.mp3	கெட்ட	ketta	bad	word
+audio/ta/fast.mp3	வேகமாக	vegamaaga	fast	word
+audio/ta/slow.mp3	மெதுவாக	medhuvaaga	slow	word
+audio/ta/happy_me.mp3	நான் மகிழ்ச்சியாக இருக்கிறேன்.	naan magizhchchiyaaga irukkiren.	I am happy.	phrase
+audio/ta/dog_fast.mp3	என் நாய் வேகமாக ஓடுகிறது.	en naai vegamaaga odugiradhu.	My dog is fast.	phrase
+audio/ta/cold_today.mp3	இன்று குளிராக இருக்கிறது.	indru kuliraaga irukkiradhu.	It is cold today.	phrase
+audio/ta/today.mp3	இன்று	indru	today	word
+audio/ta/tomorrow.mp3	நாளை	naalai	tomorrow	word
+audio/ta/yesterday.mp3	நேற்று	netru	yesterday	word
+audio/ta/morning.mp3	காலை	kaalai	morning	word
+audio/ta/night.mp3	இரவு	iravu	night	word
+audio/ta/day.mp3	நாள்	naal	day	word
+audio/ta/week.mp3	வாரம்	vaaram	week	word
+audio/ta/sunday.mp3	ஞாயிற்றுக்கிழமை	gnaayitrukkizhamai	Sunday	word
+audio/ta/monday.mp3	திங்கட்கிழமை	thingatkizhamai	Monday	word
+audio/ta/saturday.mp3	சனிக்கிழமை	sanikkizhamai	Saturday	word
+audio/ta/today_monday.mp3	இன்று திங்கட்கிழமை.	indru thingatkizhamai.	Today is Monday.	phrase
+audio/ta/see_tomorrow.mp3	நாளை சந்திப்போம்.	naalai sandhippom.	See you tomorrow.	phrase
+audio/ta/sleep_night.mp3	நான் இரவில் தூங்குகிறேன்.	naan iravil thoongugiren.	I sleep at night.	phrase
+audio/ta/L_b85.mp3	அ	a	letter அ	letter
+audio/ta/L_b86.mp3	ஆ	aa	letter ஆ	letter
+audio/ta/L_b87.mp3	இ	i	letter இ	letter
+audio/ta/L_b88.mp3	ஈ	ee	letter ஈ	letter
+audio/ta/L_b89.mp3	உ	u	letter உ	letter
+audio/ta/L_b8a.mp3	ஊ	oo	letter ஊ	letter
+audio/ta/L_b8e.mp3	எ	e	letter எ	letter
+audio/ta/L_b8f.mp3	ஏ	ē	letter ஏ	letter
+audio/ta/L_b90.mp3	ஐ	ai	letter ஐ	letter
+audio/ta/L_b92.mp3	ஒ	o	letter ஒ	letter
+audio/ta/L_b93.mp3	ஓ	ō	letter ஓ	letter
+audio/ta/L_b94.mp3	ஔ	au	letter ஔ	letter
+audio/ta/L_b83.mp3	ஃ	akh	letter ஃ	letter
+audio/ta/L_b95.mp3	க	ka	letter க	letter
+audio/ta/L_b9a.mp3	ச	cha / sa	letter ச	letter
+audio/ta/L_b9f.mp3	ட	ṭa	letter ட	letter
+audio/ta/L_ba4.mp3	த	tha	letter த	letter
+audio/ta/L_baa.mp3	ப	pa	letter ப	letter
+audio/ta/L_bb1.mp3	ற	ṟa	letter ற	letter
+audio/ta/L_b99.mp3	ங	nga	letter ங	letter
+audio/ta/L_b9e.mp3	ஞ	nya	letter ஞ	letter
+audio/ta/L_ba3.mp3	ண	ṇa	letter ண	letter
+audio/ta/L_ba8.mp3	ந	na	letter ந	letter
+audio/ta/L_bae.mp3	ம	ma	letter ம	letter
+audio/ta/L_ba9.mp3	ன	ṉa	letter ன	letter
+audio/ta/L_baf.mp3	ய	ya	letter ய	letter
+audio/ta/L_bb0.mp3	ர	ra	letter ர	letter
+audio/ta/L_bb2.mp3	ல	la	letter ல	letter
+audio/ta/L_bb5.mp3	வ	va	letter வ	letter
+audio/ta/L_bb4.mp3	ழ	zha	letter ழ	letter
+audio/ta/L_bb3.mp3	ள	ḷa	letter ள	letter
+audio/ta/L_b9c.mp3	ஜ	ja	letter ஜ	letter
+audio/ta/L_bb7.mp3	ஷ	sha	letter ஷ	letter
+audio/ta/L_bb8.mp3	ஸ	sa	letter ஸ	letter
+audio/ta/L_bb9.mp3	ஹ	ha	letter ஹ	letter
+audio/ta/L_b95-bcd-bb7.mp3	க்ஷ	ksha	letter க்ஷ	letter
