@@ -7,10 +7,10 @@ A grown-up's own recording (Grown-ups → Voices → Record) still plays first.
 | Language | Folder | Clips needed | Clips when this list was made |
 |---|---|---|---|
 | Telugu | `audio/te/` | 207 | 207 |
-| Tamil | `audio/ta/` | 192 | 0 |
-| Malayalam | `audio/ml/` | 206 | 0 |
-| Kannada | `audio/kn/` | 206 | 0 |
-| Marathi | `audio/mr/` | 205 | 0 |
+| Tamil | `audio/ta/` | 192 | 192 |
+| Malayalam | `audio/ml/` | 206 | 206 |
+| Kannada | `audio/kn/` | 206 | 206 |
+| Marathi | `audio/mr/` | 205 | 205 |
 
 ## How to add clips
 
