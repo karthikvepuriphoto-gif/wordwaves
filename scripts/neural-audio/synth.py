@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Pre-generate Tamil, Malayalam and Kannada clips with Microsoft's free neural voices.
+"""Pre-generate Tamil, Malayalam, Kannada and Marathi clips with Microsoft's free neural voices.
 
 No API key. Voices (Edge read-aloud, via the edge-tts package):
   ta  ta-IN-PallaviNeural
   ml  ml-IN-SobhanaNeural
   kn  kn-IN-SapnaNeural
+  mr  mr-IN-AarohiNeural
 
 Output: mono MP3, 44.1 kHz, 96 kbps, which iPad Safari plays.
 
@@ -15,10 +16,15 @@ audible syllable, and the file still says the letter once.
 Tamil ஃ (aytham) is silent in every Edge Tamil neural voice. The clip is made
 from ஹ், the closest short breath Pallavi will say, so the letter is audible.
 
+Marathi ट and फ are whispered when spoken alone. Those clips are made from
+टअ and फअ, the same letter with its inherent vowel, so the child still hears
+ṭa and pha.
+
 Usage (from the project root):
   python3 scripts/neural-audio/synth.py ta
   python3 scripts/neural-audio/synth.py ml
   python3 scripts/neural-audio/synth.py kn
+  python3 scripts/neural-audio/synth.py mr
 """
 import array
 import asyncio
@@ -34,6 +40,7 @@ VOICES = {
     'ta': 'ta-IN-PallaviNeural',
     'ml': 'ml-IN-SobhanaNeural',
     'kn': 'kn-IN-SapnaNeural',
+    'mr': 'mr-IN-AarohiNeural',
 }
 WORD_RATE = '-6%'
 LETTER_RATE = '-4%'
@@ -45,6 +52,9 @@ ROOT = Path(__file__).resolve().parents[2]
 # Native-script text the voice can actually say, when the isolated letter is silent.
 LETTER_SPEAK = {
     ('ta', 'ஃ'): 'ஹ்',
+    # Aarohi whispers isolated ट and फ. Adding the inherent अ keeps the letter sound (ṭa, pha).
+    ('mr', 'ट'): 'टअ',
+    ('mr', 'फ'): 'फअ',
 }
 
 
@@ -219,7 +229,7 @@ async def build_one(key: str, text: str, voice: str, outdir: Path, sem: asyncio.
 
 async def main():
     if len(sys.argv) < 2 or sys.argv[1] not in VOICES:
-        raise SystemExit('usage: python3 synth.py ta|ml|kn')
+        raise SystemExit('usage: python3 synth.py ta|ml|kn|mr')
     code = sys.argv[1]
     voice = VOICES[code]
     outdir = ROOT / 'audio' / code

@@ -155,6 +155,7 @@ for (const [name, size] of [['iPad', { width: 820, height: 1180, touch: true }],
     assert.ok(d.body.textContent.includes('Built-in Tamil voice'), 'Tamil shows its built-in voice when the device has none');
     assert.ok(d.body.textContent.includes('Built-in Malayalam voice'), 'Malayalam shows its built-in voice when the device has none');
     assert.ok(d.body.textContent.includes('Built-in Kannada voice'), 'Kannada shows its built-in voice when the device has none');
+    assert.ok(d.body.textContent.includes('Built-in Marathi voice'), 'Marathi shows its built-in voice when the device has none');
     assert.ok(d.body.textContent.includes('Your own recordings are always used first'));
     assert.ok(d.querySelector('[data-act="recordLang"]'), 'grown-ups can still record a voice');
     const hearts = d.querySelector('[data-set="hearts"]'); hearts.checked = false;
@@ -175,10 +176,10 @@ for (const [name, size] of [['iPad', { width: 820, height: 1180, touch: true }],
     assert.equal(main._test.S.stats.letters, 1);
   });
 
-  test(`${name}: Tamil, Malayalam and Kannada play bundled voice clips`, async () => {
+  test(`${name}: Tamil, Malayalam, Kannada and Marathi play bundled voice clips`, async () => {
     const env = await boot(size); const { d, main } = env;
     main._test.S.onboarded = true;
-    for (const code of ['ta', 'ml', 'kn']) {
+    for (const code of ['ta', 'ml', 'kn', 'mr']) {
       main._test.S.current = code; main._test.render();
       click(d, '[data-act="tab"][data-arg="words"]');
       click(d, '[data-act="sayItem"][data-arg="hello"]');

@@ -26,8 +26,8 @@ test('phrases with English letters line up word for word', () => {
   }
 });
 
-test('Telugu, Tamil, Malayalam and Kannada have a playable voice clip for every word, phrase and letter', () => {
-  const scripts = { te: /[\u0C00-\u0C7F]/, ta: /[\u0B80-\u0BFF]/, ml: /[\u0D00-\u0D7F]/, kn: /[\u0C80-\u0CFF]/ };
+test('Telugu, Tamil, Malayalam, Kannada and Marathi have a playable voice clip for every word, phrase and letter', () => {
+  const scripts = { te: /[\u0C00-\u0C7F]/, ta: /[\u0B80-\u0BFF]/, ml: /[\u0D00-\u0D7F]/, kn: /[\u0C80-\u0CFF]/, mr: /[\u0900-\u097F]/ };
   for (const [code, re] of Object.entries(scripts)) {
     const C = E.buildCourse(LANG_BY_CODE[code]);
     const keys = [];
